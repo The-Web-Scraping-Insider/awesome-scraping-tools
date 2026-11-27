@@ -112,7 +112,7 @@ def cells(t: dict, stats: dict, today: date) -> tuple[str, str, str]:
     if lic in (None, "", "check"):
         lic = (st or {}).get("license") or "?"
     if st:
-        return lic, fmt_stars(st["stars"]), freshness(st["last_commit"], st["archived"], today)
+        return lic, f"⭐ {fmt_stars(st['stars'])}", freshness(st["last_commit"], st["archived"], today)
     base = f"https://img.shields.io/github"
     stars = f"![stars]({base}/stars/{t['repo']}?style=flat-square&label=%E2%98%85&color=555)"
     last = f"![last commit]({base}/last-commit/{t['repo']}?style=flat-square&label=)"

@@ -48,14 +48,14 @@ Work out which anti-bot vendor, CAPTCHA and tech stack you're up against before 
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**Scrapfly Anti-bot Detector**](https://github.com/scrapfly/Antibot-Detector) | Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target. | JavaScript | NPOSL-3.0 | 635 | 🟢 Nov 2026 |
+| [**Scrapfly Anti-bot Detector**](https://github.com/scrapfly/Antibot-Detector) | Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target. | JavaScript | NPOSL-3.0 | ⭐ 635 | 🟢 Nov 2026 |
 
 ### Tech detection
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**webanalyze**](https://github.com/rverton/webanalyze) | Go port of Wappalyzer. CLI that detects a site's tech stack (CMS, frameworks, CDNs) in bulk. | Go | MIT | 1.2k | 🟢 Sep 2026 |
-| [**wappalyzergo**](https://github.com/projectdiscovery/wappalyzergo) | Wappalyzer-style tech fingerprinting as a Go library, easy to embed in pipelines. | Go | MIT | 1.1k | 🟢 Nov 2026 |
+| [**webanalyze**](https://github.com/rverton/webanalyze) | Go port of Wappalyzer. CLI that detects a site's tech stack (CMS, frameworks, CDNs) in bulk. | Go | MIT | ⭐ 1.2k | 🟢 Sep 2026 |
+| [**wappalyzergo**](https://github.com/projectdiscovery/wappalyzergo) | Wappalyzer-style tech fingerprinting as a Go library, easy to embed in pipelines. | Go | MIT | ⭐ 1.1k | 🟢 Nov 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -65,12 +65,12 @@ Fingerprint and bot-detection test pages. Point your scraper at these and see wh
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**CreepJS**](https://github.com/abrahamjuliot/creepjs) | Exposes leaks and lies in spoofed browser fingerprints. The standard benchmark for stealth setups (only the GitHub Pages deploy is official). | JavaScript | MIT | 2.6k | 🟢 Jun 2026 |
-| [**rebrowser-bot-detector**](https://github.com/rebrowser/rebrowser-bot-detector) | Modern tests for Puppeteer/Playwright automation leaks (Runtime.enable, CDP, sourceURL). | JavaScript | ? | 166 | 🟢 Oct 2026 |
-| [**Brotector**](https://github.com/kaliiiiiiiiii/brotector) | Aggressive webdriver/CDP detector. A good stress test for stealth browsers. | JavaScript | MIT | 283 | 🗄️ Archived |
-| [**BotD**](https://github.com/fingerprintjs/botd) | FingerprintJS's open-source client-side bot detection. Run your scraper against it to see what gets flagged. | TypeScript | MIT | 1.5k | 🟢 Nov 2026 |
-| [**FPScanner**](https://github.com/antoinevastel/fpscanner) | Self-hosted fingerprinting and bot detection library by Antoine Vastel. | JavaScript | MIT | 803 | 🟢 Aug 2026 |
-| [**TrackMe**](https://github.com/pagpeter/TrackMe) | The server behind tls.peet.ws. Echoes your TLS (JA3/JA4) and HTTP/2 fingerprint; self-hostable. | Go | GPL-3.0 | 481 | 🟢 Aug 2026 |
+| [**CreepJS**](https://github.com/abrahamjuliot/creepjs) | Exposes leaks and lies in spoofed browser fingerprints. The standard benchmark for stealth setups (only the GitHub Pages deploy is official). | JavaScript | MIT | ⭐ 2.6k | 🟢 Jun 2026 |
+| [**rebrowser-bot-detector**](https://github.com/rebrowser/rebrowser-bot-detector) | Modern tests for Puppeteer/Playwright automation leaks (Runtime.enable, CDP, sourceURL). | JavaScript | ? | ⭐ 166 | 🟢 Oct 2026 |
+| [**Brotector**](https://github.com/kaliiiiiiiiii/brotector) | Aggressive webdriver/CDP detector. A good stress test for stealth browsers. | JavaScript | MIT | ⭐ 283 | 🗄️ Archived |
+| [**BotD**](https://github.com/fingerprintjs/botd) | FingerprintJS's open-source client-side bot detection. Run your scraper against it to see what gets flagged. | TypeScript | MIT | ⭐ 1.5k | 🟢 Nov 2026 |
+| [**FPScanner**](https://github.com/antoinevastel/fpscanner) | Self-hosted fingerprinting and bot detection library by Antoine Vastel. | JavaScript | MIT | ⭐ 803 | 🟢 Aug 2026 |
+| [**TrackMe**](https://github.com/pagpeter/TrackMe) | The server behind tls.peet.ws. Echoes your TLS (JA3/JA4) and HTTP/2 fingerprint; self-hostable. | Go | GPL-3.0 | ⭐ 481 | 🟢 Aug 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -84,18 +84,18 @@ Match a real browser's TLS handshake, HTTP/2 settings and headers without runnin
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**curl-impersonate**](https://github.com/lexiforest/curl-impersonate) | Patched curl that matches real browser TLS and HTTP/2 handshakes. The base layer most impersonation libraries build on. | C | MIT | 2.9k | 🟢 Nov 2026 |
-| [**curl_cffi**](https://github.com/lexiforest/curl_cffi) | requests-style Python client on curl-impersonate, with HTTP/2, HTTP/3, websockets and async. | Python | MIT | 6.9k | 🟢 Nov 2026 |
-| [**tls-client**](https://github.com/bogdanfinn/tls-client) | Go HTTP client with browser TLS profiles, plus Python and Node wrappers. | Go | BSD-3-Clause | 2k | 🟢 Nov 2026 |
-| [**rnet**](https://github.com/0x676e67/rnet) | Python bindings for a fast Rust HTTP client with browser impersonation. | Rust/Python | Apache-2.0 | 1.5k | 🟢 Nov 2026 |
+| [**curl-impersonate**](https://github.com/lexiforest/curl-impersonate) | Patched curl that matches real browser TLS and HTTP/2 handshakes. The base layer most impersonation libraries build on. | C | MIT | ⭐ 2.9k | 🟢 Nov 2026 |
+| [**curl_cffi**](https://github.com/lexiforest/curl_cffi) | requests-style Python client on curl-impersonate, with HTTP/2, HTTP/3, websockets and async. | Python | MIT | ⭐ 6.9k | 🟢 Nov 2026 |
+| [**tls-client**](https://github.com/bogdanfinn/tls-client) | Go HTTP client with browser TLS profiles, plus Python and Node wrappers. | Go | BSD-3-Clause | ⭐ 2k | 🟢 Nov 2026 |
+| [**rnet**](https://github.com/0x676e67/rnet) | Python bindings for a fast Rust HTTP client with browser impersonation. | Rust/Python | Apache-2.0 | ⭐ 1.5k | 🟢 Nov 2026 |
 
 ### Headers & fingerprints
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**fingerprint-suite**](https://github.com/apify/fingerprint-suite) | Apify's header-generator, fingerprint-generator and fingerprint-injector, modelled on real traffic. | TypeScript | Apache-2.0 | 2.7k | 🟢 Nov 2026 |
-| [**BrowserForge**](https://github.com/daijro/browserforge) | Python reimplementation of fingerprint-suite. Realistic headers and fingerprints in about 0.1 ms. | Python | Apache-2.0 | 1.3k | 🟢 Oct 2026 |
-| [**fake-useragent**](https://github.com/fake-useragent/fake-useragent) | Up-to-date real-world user-agent strings, filterable by browser and OS. | Python | Apache-2.0 | 4k | 🗄️ Archived |
+| [**fingerprint-suite**](https://github.com/apify/fingerprint-suite) | Apify's header-generator, fingerprint-generator and fingerprint-injector, modelled on real traffic. | TypeScript | Apache-2.0 | ⭐ 2.7k | 🟢 Nov 2026 |
+| [**BrowserForge**](https://github.com/daijro/browserforge) | Python reimplementation of fingerprint-suite. Realistic headers and fingerprints in about 0.1 ms. | Python | Apache-2.0 | ⭐ 1.3k | 🟢 Oct 2026 |
+| [**fake-useragent**](https://github.com/fake-useragent/fake-useragent) | Up-to-date real-world user-agent strings, filterable by browser and OS. | Python | Apache-2.0 | ⭐ 4k | 🗄️ Archived |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -105,9 +105,9 @@ Self-hosted solvers for JS challenges and CAPTCHAs.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | Proxy server that solves Cloudflare JS challenges in a real browser and hands back cookies and HTML. | Python | MIT | 16.3k | 🟢 Oct 2026 |
-| [**Byparr**](https://github.com/ThePhaseless/Byparr) | Drop-in FlareSolverr alternative built on SeleniumBase and FastAPI. | Python | GPL-3.0 | 2.1k | 🟢 Nov 2026 |
-| [**ddddocr**](https://github.com/sml2h3/ddddocr) | Offline OCR for image and slider CAPTCHAs. No API keys. | Python | MIT | 15k | 🟡 Mar 2026 |
+| [**FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | Proxy server that solves Cloudflare JS challenges in a real browser and hands back cookies and HTML. | Python | MIT | ⭐ 16.3k | 🟢 Oct 2026 |
+| [**Byparr**](https://github.com/ThePhaseless/Byparr) | Drop-in FlareSolverr alternative built on SeleniumBase and FastAPI. | Python | GPL-3.0 | ⭐ 2.1k | 🟢 Nov 2026 |
+| [**ddddocr**](https://github.com/sml2h3/ddddocr) | Offline OCR for image and slider CAPTCHAs. No API keys. | Python | MIT | ⭐ 15k | 🟡 Mar 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -117,9 +117,9 @@ Check, rotate and run your own proxy layer.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**mubeng**](https://github.com/mubeng/mubeng) | Fast proxy checker and IP rotator that runs as a local rotating proxy. | Go | Apache-2.0 | 2.8k | 🟢 Sep 2026 |
-| [**proxy-scraper-checker**](https://github.com/monosans/proxy-scraper-checker) | Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained. | Rust | MIT | 1.4k | 🟢 Nov 2026 |
-| [**proxy.py**](https://github.com/abhinavsingh/proxy.py) | Lightweight, pluggable proxy server. Handy for custom rotation or header logic. | Python | BSD-3 | 3.6k | 🔴 Mar 2025 |
+| [**mubeng**](https://github.com/mubeng/mubeng) | Fast proxy checker and IP rotator that runs as a local rotating proxy. | Go | Apache-2.0 | ⭐ 2.8k | 🟢 Sep 2026 |
+| [**proxy-scraper-checker**](https://github.com/monosans/proxy-scraper-checker) | Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained. | Rust | MIT | ⭐ 1.4k | 🟢 Nov 2026 |
+| [**proxy.py**](https://github.com/abhinavsingh/proxy.py) | Lightweight, pluggable proxy server. Handy for custom rotation or header logic. | Python | BSD-3 | ⭐ 3.6k | 🔴 Mar 2025 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -129,9 +129,9 @@ Intercept traffic, then turn it into something you can call directly. Usually fa
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**mitmproxy**](https://github.com/mitmproxy/mitmproxy) | Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs. | Python | MIT | 47.2k | 🟢 Nov 2026 |
-| [**HTTP Toolkit**](https://github.com/httptoolkit/httptoolkit) | GUI HTTPS debugger with one-click interception for browsers, Docker and Android. | TypeScript | AGPL-3.0 | 3.7k | 🟡 Feb 2026 |
-| [**mitmproxy2swagger**](https://github.com/alufers/mitmproxy2swagger) | Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API. | Python | MIT | 9.7k | 🟢 Jun 2026 |
+| [**mitmproxy**](https://github.com/mitmproxy/mitmproxy) | Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs. | Python | MIT | ⭐ 47.2k | 🟢 Nov 2026 |
+| [**HTTP Toolkit**](https://github.com/httptoolkit/httptoolkit) | GUI HTTPS debugger with one-click interception for browsers, Docker and Android. | TypeScript | AGPL-3.0 | ⭐ 3.7k | 🟡 Feb 2026 |
+| [**mitmproxy2swagger**](https://github.com/alufers/mitmproxy2swagger) | Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API. | Python | MIT | ⭐ 9.7k | 🟢 Jun 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -141,9 +141,9 @@ Deobfuscate and unpack the scripts that generate tokens and sensor data.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**webcrack**](https://github.com/j4k0xb/webcrack) | Deobfuscates obfuscator.io output, unminifies, and unpacks webpack/browserify bundles. | TypeScript | MIT | 3.1k | 🟢 Nov 2026 |
-| [**synchrony**](https://github.com/relative/synchrony) | Cleaner and deobfuscator for javascript-obfuscator output. | TypeScript | GPL-3.0 | 1.3k | 🟢 Jul 2026 |
-| [**javascript-deobfuscator**](https://github.com/ben-sb/javascript-deobfuscator) | General-purpose deobfuscator behind deobfuscate.io. | TypeScript | Apache-2.0 | 1.2k | 🟡 Jul 2025 |
+| [**webcrack**](https://github.com/j4k0xb/webcrack) | Deobfuscates obfuscator.io output, unminifies, and unpacks webpack/browserify bundles. | TypeScript | MIT | ⭐ 3.1k | 🟢 Nov 2026 |
+| [**synchrony**](https://github.com/relative/synchrony) | Cleaner and deobfuscator for javascript-obfuscator output. | TypeScript | GPL-3.0 | ⭐ 1.3k | 🟢 Jul 2026 |
+| [**javascript-deobfuscator**](https://github.com/ben-sb/javascript-deobfuscator) | General-purpose deobfuscator behind deobfuscate.io. | TypeScript | Apache-2.0 | ⭐ 1.2k | 🟡 Jul 2025 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -155,21 +155,21 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**mdream**](https://github.com/harlan-zw/mdream) | Zero-dependency, LLM-tuned HTML to Markdown converter with a crawler CLI. | TypeScript | MIT | 1k | 🟢 Nov 2026 |
-| [**html-to-markdown**](https://github.com/xberg-io/html-to-markdown) | Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too. | Rust | MIT | 890 | 🟢 Nov 2026 |
-| [**dom-to-semantic-markdown**](https://github.com/romansky/dom-to-semantic-markdown) | DOM to semantic Markdown optimised for LLMs, with a CLI. | TypeScript | MIT | 1k | 🟡 May 2025 |
-| [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | 7.2k | 🟢 Nov 2026 |
-| [**Readability.js**](https://github.com/mozilla/readability) | Mozilla's article extractor, the engine behind Firefox Reader View. | JavaScript | Apache-2.0 | 11.6k | 🟢 Jul 2026 |
+| [**mdream**](https://github.com/harlan-zw/mdream) | Zero-dependency, LLM-tuned HTML to Markdown converter with a crawler CLI. | TypeScript | MIT | ⭐ 1k | 🟢 Nov 2026 |
+| [**html-to-markdown**](https://github.com/xberg-io/html-to-markdown) | Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too. | Rust | MIT | ⭐ 890 | 🟢 Nov 2026 |
+| [**dom-to-semantic-markdown**](https://github.com/romansky/dom-to-semantic-markdown) | DOM to semantic Markdown optimised for LLMs, with a CLI. | TypeScript | MIT | ⭐ 1k | 🟡 May 2025 |
+| [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | ⭐ 7.2k | 🟢 Nov 2026 |
+| [**Readability.js**](https://github.com/mozilla/readability) | Mozilla's article extractor, the engine behind Firefox Reader View. | JavaScript | Apache-2.0 | ⭐ 11.6k | 🟢 Jul 2026 |
 
 ### Parsing & cleaning
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**extruct**](https://github.com/scrapinghub/extruct) | Pulls JSON-LD, microdata, OpenGraph and RDFa out of HTML. Often the easiest data on the page. | Python | BSD-3 | 986 | 🟢 Oct 2026 |
-| [**price-parser**](https://github.com/scrapinghub/price-parser) | Extracts amount and currency from messy price strings. | Python | BSD-3 | 352 | 🟢 Nov 2026 |
-| [**dateparser**](https://github.com/scrapinghub/dateparser) | Parses human dates in 200+ languages ("2 days ago", "le 3 mars"). | Python | BSD-3 | 2.9k | 🟢 Nov 2026 |
-| [**chompjs**](https://github.com/Nykakin/chompjs) | Parses JavaScript objects inside <script> tags into Python dicts. | Python | MIT | 221 | 🟢 Oct 2026 |
-| [**html-text**](https://github.com/zytedata/html-text) | Clean, whitespace-aware text extraction from HTML. | Python | MIT | 20 | 🟢 Nov 2026 |
+| [**extruct**](https://github.com/scrapinghub/extruct) | Pulls JSON-LD, microdata, OpenGraph and RDFa out of HTML. Often the easiest data on the page. | Python | BSD-3 | ⭐ 986 | 🟢 Oct 2026 |
+| [**price-parser**](https://github.com/scrapinghub/price-parser) | Extracts amount and currency from messy price strings. | Python | BSD-3 | ⭐ 352 | 🟢 Nov 2026 |
+| [**dateparser**](https://github.com/scrapinghub/dateparser) | Parses human dates in 200+ languages ("2 days ago", "le 3 mars"). | Python | BSD-3 | ⭐ 2.9k | 🟢 Nov 2026 |
+| [**chompjs**](https://github.com/Nykakin/chompjs) | Parses JavaScript objects inside <script> tags into Python dicts. | Python | MIT | ⭐ 221 | 🟢 Oct 2026 |
+| [**html-text**](https://github.com/zytedata/html-text) | Clean, whitespace-aware text extraction from HTML. | Python | MIT | ⭐ 20 | 🟢 Nov 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -181,24 +181,24 @@ Add-ons for running crawls politely and keeping them healthy.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**Protego**](https://github.com/scrapy/protego) | Modern robots.txt parser with wildcards, crawl-delay and sitemaps. | Python | BSD-3 | 98 | 🟢 Nov 2026 |
-| [**ultimate-sitemap-parser**](https://github.com/GateNLP/ultimate-sitemap-parser) | Finds and parses every sitemap on a site, including nested and gzipped ones. | Python | GPL-3.0 | 258 | 🟢 Nov 2026 |
+| [**Protego**](https://github.com/scrapy/protego) | Modern robots.txt parser with wildcards, crawl-delay and sitemaps. | Python | BSD-3 | ⭐ 98 | 🟢 Nov 2026 |
+| [**ultimate-sitemap-parser**](https://github.com/GateNLP/ultimate-sitemap-parser) | Finds and parses every sitemap on a site, including nested and gzipped ones. | Python | GPL-3.0 | ⭐ 258 | 🟢 Nov 2026 |
 
 ### Scrapy add-ons
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**scrapy-playwright**](https://github.com/scrapy-plugins/scrapy-playwright) | Render JavaScript pages inside Scrapy spiders with Playwright. | Python | BSD-3 | 1.5k | 🟢 Nov 2026 |
-| [**scrapy-impersonate**](https://github.com/jxlil/scrapy-impersonate) | Scrapy download handler that uses curl_cffi for TLS impersonation. | Python | MIT | 243 | 🟢 Nov 2026 |
-| [**scrapy-rotating-proxies**](https://github.com/TeamHG-Memex/scrapy-rotating-proxies) | Rotates proxies and benches dead ones automatically. | Python | MIT | 773 | 🟡 Apr 2026 |
-| [**Spidermon**](https://github.com/scrapinghub/spidermon) | Monitoring and data validation for Scrapy spiders, with alerts. | Python | BSD-3 | 564 | 🟢 Oct 2026 |
-| [**ScrapydWeb**](https://github.com/my8100/scrapydweb) | Web UI for managing Scrapyd clusters, schedules and logs. | Python | GPL-3.0 | 3.4k | 🔴 Feb 2025 |
+| [**scrapy-playwright**](https://github.com/scrapy-plugins/scrapy-playwright) | Render JavaScript pages inside Scrapy spiders with Playwright. | Python | BSD-3 | ⭐ 1.5k | 🟢 Nov 2026 |
+| [**scrapy-impersonate**](https://github.com/jxlil/scrapy-impersonate) | Scrapy download handler that uses curl_cffi for TLS impersonation. | Python | MIT | ⭐ 243 | 🟢 Nov 2026 |
+| [**scrapy-rotating-proxies**](https://github.com/TeamHG-Memex/scrapy-rotating-proxies) | Rotates proxies and benches dead ones automatically. | Python | MIT | ⭐ 773 | 🟡 Apr 2026 |
+| [**Spidermon**](https://github.com/scrapinghub/spidermon) | Monitoring and data validation for Scrapy spiders, with alerts. | Python | BSD-3 | ⭐ 564 | 🟢 Oct 2026 |
+| [**ScrapydWeb**](https://github.com/my8100/scrapydweb) | Web UI for managing Scrapyd clusters, schedules and logs. | Python | GPL-3.0 | ⭐ 3.4k | 🔴 Feb 2025 |
 
 ### Monitoring
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**changedetection.io**](https://github.com/dgtlmoon/changedetection.io) | Self-hosted page change monitoring with browser steps and alerts. | Python | Apache-2.0 | 36.1k | 🟢 Nov 2026 |
+| [**changedetection.io**](https://github.com/dgtlmoon/changedetection.io) | Self-hosted page change monitoring with browser steps and alerts. | Python | Apache-2.0 | ⭐ 36.1k | 🟢 Nov 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -208,8 +208,8 @@ Small things that save time every day.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**curlconverter**](https://github.com/curlconverter/curlconverter) | Turns a DevTools 'Copy as cURL' into Python, Node, Go and more. | TypeScript | MIT | 8.2k | 🟡 Mar 2026 |
-| [**SelectorGadget**](https://github.com/cantino/selectorgadget) | Point-and-click CSS selector finder. Old, still useful. | JavaScript | MIT | 1.1k | 🟢 May 2026 |
+| [**curlconverter**](https://github.com/curlconverter/curlconverter) | Turns a DevTools 'Copy as cURL' into Python, Node, Go and more. | TypeScript | MIT | ⭐ 8.2k | 🟡 Mar 2026 |
+| [**SelectorGadget**](https://github.com/cantino/selectorgadget) | Point-and-click CSS selector finder. Old, still useful. | JavaScript | MIT | ⭐ 1.1k | 🟢 May 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
