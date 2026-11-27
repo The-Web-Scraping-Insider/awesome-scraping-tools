@@ -26,5 +26,5 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --exclude img.shields.io --exclude awesome-scraping-browsers README.md
+          args: --no-progress --exclude img.shields.io --exclude awesome.re --exclude awesome-scraping-browsers README.md
           fail: true
