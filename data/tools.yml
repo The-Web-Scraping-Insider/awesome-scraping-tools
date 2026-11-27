@@ -1,0 +1,138 @@
+# Source of truth for the README. Edit this file, then run:
+#   python scripts/build_readme.py
+#
+# status: listed   -> appears in the README
+#         review   -> kept here, hidden until someone checks it (licence, maintenance, scope)
+#         browsers -> belongs in awesome-scraping-browsers; kept here until that list exists
+# license: "check" means we have not confirmed it yet.
+
+sections:
+  - id: recon
+    title: "1. Recon: what's protecting this site?"
+    intro: Work out which anti-bot vendor, CAPTCHA and tech stack you're up against before you write a line of scraper code.
+    categories: [Anti-bot recon, Tech detection]
+  - id: test
+    title: "2. Test your setup"
+    intro: Fingerprint and bot-detection test pages. Point your scraper at these and see what leaks.
+    categories: [Fingerprint test pages]
+  - id: look-real
+    title: "3. Look like a real browser"
+    intro: Match a real browser's TLS handshake, HTTP/2 settings and headers without running one.
+    note: "Need an actual browser? Stealth browsers, patched Playwright/Puppeteer and human-like input live in [awesome-scraping-browsers](https://github.com/The-Web-Scraping-Insider/awesome-scraping-browsers)."
+    categories: [TLS / HTTP impersonation, Headers & fingerprints, Stealth browsers & patches, Human behaviour]
+  - id: challenges
+    title: "4. Get past challenges"
+    intro: Self-hosted solvers for JS challenges and CAPTCHAs.
+    categories: [Challenge & CAPTCHA solvers]
+  - id: proxies
+    title: "5. Proxies"
+    intro: Check, rotate and run your own proxy layer.
+    categories: [Proxy tools]
+  - id: hidden-api
+    title: "6. Find the hidden API"
+    intro: Intercept traffic, then turn it into something you can call directly. Usually faster and more stable than parsing HTML.
+    categories: [API discovery & interception]
+  - id: reverse-js
+    title: "7. Reverse the JavaScript"
+    intro: Deobfuscate and unpack the scripts that generate tokens and sensor data.
+    categories: [JS deobfuscation]
+  - id: extract
+    title: "8. Extract & clean"
+    intro: Turn HTML into clean text, Markdown for LLMs, or structured fields.
+    categories: [HTML to Markdown, Parsing & cleaning]
+  - id: run
+    title: "9. Crawl, run & monitor"
+    intro: Add-ons for running crawls politely and keeping them healthy.
+    categories: [Crawl helpers, Scrapy add-ons, Monitoring]
+  - id: dev
+    title: "10. Dev utilities"
+    intro: Small things that save time every day.
+    categories: [Dev utilities]
+
+tools:
+  - {name: Scrapfly Anti-bot Detector, category: Anti-bot recon, repo: scrapfly/Antibot-Detector, lang: JavaScript, license: NPOSL-3.0, status: listed, desc: "Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target."}
+  - {name: webanalyze, category: Tech detection, repo: rverton/webanalyze, lang: Go, license: MIT, status: listed, desc: "Go port of Wappalyzer. CLI that detects a site's tech stack (CMS, frameworks, CDNs) in bulk."}
+  - {name: wappalyzergo, category: Tech detection, repo: projectdiscovery/wappalyzergo, lang: Go, license: MIT, status: listed, desc: "Wappalyzer-style tech fingerprinting as a Go library, easy to embed in pipelines."}
+
+  - {name: CreepJS, category: Fingerprint test pages, repo: abrahamjuliot/creepjs, lang: JavaScript, license: MIT, status: listed, desc: "Exposes leaks and lies in spoofed browser fingerprints. The standard benchmark for stealth setups (only the GitHub Pages deploy is official)."}
+  - {name: rebrowser-bot-detector, category: Fingerprint test pages, repo: rebrowser/rebrowser-bot-detector, lang: JavaScript, license: check, status: listed, desc: "Modern tests for Puppeteer/Playwright automation leaks (Runtime.enable, CDP, sourceURL)."}
+  - {name: Brotector, category: Fingerprint test pages, repo: kaliiiiiiiiii/brotector, lang: JavaScript, license: check, status: listed, desc: "Aggressive webdriver/CDP detector. A good stress test for stealth browsers."}
+  - {name: BotD, category: Fingerprint test pages, repo: fingerprintjs/botd, lang: TypeScript, license: MIT, status: listed, desc: "FingerprintJS's open-source client-side bot detection. Run your scraper against it to see what gets flagged."}
+  - {name: FPScanner, category: Fingerprint test pages, repo: antoinevastel/fpscanner, lang: JavaScript, license: MIT, status: listed, desc: "Self-hosted fingerprinting and bot detection library by Antoine Vastel."}
+  - {name: TrackMe, category: Fingerprint test pages, repo: pagpeter/TrackMe, lang: Go, license: check, status: listed, desc: "The server behind tls.peet.ws. Echoes your TLS (JA3/JA4) and HTTP/2 fingerprint; self-hostable."}
+  - {name: JA4+, category: Fingerprint test pages, repo: FoxIO-LLC/ja4, lang: Multi, license: "BSD-3 / FoxIO", status: review, desc: "Reference implementation of the JA4 TLS/HTTP fingerprints WAFs use."}
+  - {name: creepjs-bypass-tests, category: Fingerprint test pages, repo: scrapingforge/creepjs-bypass-tests, lang: Multi, license: check, status: review, desc: "Dockerised harness testing Puppeteer, Playwright, Selenium, chromedp and Camoufox against CreepJS."}
+
+  - {name: curl-impersonate, category: TLS / HTTP impersonation, repo: lexiforest/curl-impersonate, lang: C, license: MIT, status: listed, desc: "Patched curl that matches real browser TLS and HTTP/2 handshakes. The base layer most impersonation libraries build on."}
+  - {name: curl_cffi, category: TLS / HTTP impersonation, repo: lexiforest/curl_cffi, lang: Python, license: MIT, status: listed, desc: "requests-style Python client on curl-impersonate, with HTTP/2, HTTP/3, websockets and async."}
+  - {name: tls-client, category: TLS / HTTP impersonation, repo: bogdanfinn/tls-client, lang: Go, license: check, status: listed, desc: "Go HTTP client with browser TLS profiles, plus Python and Node wrappers."}
+  - {name: rnet, category: TLS / HTTP impersonation, repo: 0x676e67/rnet, lang: Rust/Python, license: check, status: listed, desc: "Python bindings for a fast Rust HTTP client with browser impersonation."}
+  - {name: hrequests, category: TLS / HTTP impersonation, repo: daijro/hrequests, lang: Python, license: check, status: review, desc: "requests replacement with TLS impersonation and a headless-browser fallback."}
+  - {name: fingerprint-suite, category: Headers & fingerprints, repo: apify/fingerprint-suite, lang: TypeScript, license: Apache-2.0, status: listed, desc: "Apify's header-generator, fingerprint-generator and fingerprint-injector, modelled on real traffic."}
+  - {name: BrowserForge, category: Headers & fingerprints, repo: daijro/browserforge, lang: Python, license: Apache-2.0, status: listed, desc: "Python reimplementation of fingerprint-suite. Realistic headers and fingerprints in about 0.1 ms."}
+  - {name: fake-useragent, category: Headers & fingerprints, repo: fake-useragent/fake-useragent, lang: Python, license: Apache-2.0, status: listed, desc: "Up-to-date real-world user-agent strings, filterable by browser and OS."}
+  - {name: Camoufox, category: Stealth browsers & patches, repo: daijro/camoufox, lang: C++/Python, license: MPL-2.0, status: browsers, desc: "Custom Firefox build with engine-level fingerprint spoofing. Playwright-compatible."}
+  - {name: Patchright, category: Stealth browsers & patches, repo: Kaliiiiiiiiii-Vinyzu/patchright, lang: TypeScript/Python, license: Apache-2.0, status: browsers, desc: "Drop-in patched Playwright (Chromium) that removes common automation leaks."}
+  - {name: rebrowser-patches, category: Stealth browsers & patches, repo: rebrowser/rebrowser-patches, lang: JavaScript, license: check, status: browsers, desc: "Patches Puppeteer/Playwright to remove the Runtime.enable CDP leak. Toggle on and off."}
+  - {name: nodriver, category: Stealth browsers & patches, repo: ultrafunkamsterdam/nodriver, lang: Python, license: AGPL-3.0, status: browsers, desc: "Successor to undetected-chromedriver. Drives Chrome over raw CDP with no WebDriver."}
+  - {name: undetected-chromedriver, category: Stealth browsers & patches, repo: ultrafunkamsterdam/undetected-chromedriver, lang: Python, license: GPL-3.0, status: browsers, desc: "Patched Selenium ChromeDriver that avoids basic bot checks. Older, still widely used."}
+  - {name: puppeteer-extra-plugin-stealth, category: Stealth browsers & patches, repo: berstend/puppeteer-extra, lang: JavaScript, license: MIT, status: browsers, desc: "The classic Puppeteer evasion plugins. Less effective against modern WAFs, still a useful baseline."}
+  - {name: CDP-Patches, category: Stealth browsers & patches, repo: Kaliiiiiiiiii-Vinyzu/CDP-Patches, lang: Python, license: check, status: browsers, desc: "Makes CDP clicks and typing look like OS-level input."}
+  - {name: Botright, category: Stealth browsers & patches, repo: Vinyzu/Botright, lang: Python, license: check, status: browsers, desc: "Playwright wrapper with fingerprint switching and CAPTCHA solving."}
+  - {name: ghost-cursor, category: Human behaviour, repo: Xetera/ghost-cursor, lang: TypeScript, license: MIT, status: browsers, desc: "Human-like mouse paths (Bezier curves, overshoot) for Puppeteer."}
+  - {name: HumanCursor, category: Human behaviour, repo: riflosnake/HumanCursor, lang: Python, license: check, status: browsers, desc: "Human-like mouse movement for Selenium and Playwright."}
+
+  - {name: FlareSolverr, category: Challenge & CAPTCHA solvers, repo: FlareSolverr/FlareSolverr, lang: Python, license: MIT, status: listed, desc: "Proxy server that solves Cloudflare JS challenges in a real browser and hands back cookies and HTML."}
+  - {name: Byparr, category: Challenge & CAPTCHA solvers, repo: ThePhaseless/Byparr, lang: Python, license: check, status: listed, desc: "Drop-in FlareSolverr alternative built on SeleniumBase and FastAPI."}
+  - {name: ddddocr, category: Challenge & CAPTCHA solvers, repo: sml2h3/ddddocr, lang: Python, license: MIT, status: listed, desc: "Offline OCR for image and slider CAPTCHAs. No API keys."}
+  - {name: trawl, category: Challenge & CAPTCHA solvers, repo: germondai/trawl, lang: TypeScript, license: check, status: review, desc: "Self-hosted challenge engine with a FlareSolverr-compatible API."}
+  - {name: Turnstile-Solver, category: Challenge & CAPTCHA solvers, repo: Theyka/Turnstile-Solver, lang: Python, license: check, status: review, desc: "Patchright-based Cloudflare Turnstile solver exposed as an API."}
+  - {name: Buster, category: Challenge & CAPTCHA solvers, repo: dessant/buster, lang: JavaScript, license: GPL-3.0, status: review, desc: "Browser extension that solves reCAPTCHA through the audio challenge."}
+
+  - {name: mubeng, category: Proxy tools, repo: mubeng/mubeng, lang: Go, license: Apache-2.0, status: listed, desc: "Fast proxy checker and IP rotator that runs as a local rotating proxy."}
+  - {name: proxy-scraper-checker, category: Proxy tools, repo: monosans/proxy-scraper-checker, lang: Rust, license: MIT, status: listed, desc: "Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained."}
+  - {name: proxy.py, category: Proxy tools, repo: abhinavsingh/proxy.py, lang: Python, license: BSD-3, status: listed, desc: "Lightweight, pluggable proxy server. Handy for custom rotation or header logic."}
+  - {name: ProxyBroker, category: Proxy tools, repo: constverum/ProxyBroker, lang: Python, license: Apache-2.0, status: review, desc: "Finds, checks and serves public proxies. Stale; a proxybroker2 fork exists."}
+
+  - {name: mitmproxy, category: API discovery & interception, repo: mitmproxy/mitmproxy, lang: Python, license: MIT, status: listed, desc: "Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs."}
+  - {name: HTTP Toolkit, category: API discovery & interception, repo: httptoolkit/httptoolkit, lang: TypeScript, license: AGPL-3.0, status: listed, desc: "GUI HTTPS debugger with one-click interception for browsers, Docker and Android."}
+  - {name: mitmproxy2swagger, category: API discovery & interception, repo: alufers/mitmproxy2swagger, lang: Python, license: MIT, status: listed, desc: "Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API."}
+  - {name: mitm2openapi, category: API discovery & interception, repo: Arkptz/mitm2openapi, lang: Rust, license: check, status: review, desc: "Single-binary Rust rewrite of mitmproxy2swagger."}
+  - {name: Integuru, category: API discovery & interception, repo: Integuru-AI/Integuru, lang: Python, license: check, status: review, desc: "Reads a HAR file and generates code that calls the site's internal APIs."}
+  - {name: httpdbg, category: API discovery & interception, repo: cle-b/httpdbg, lang: Python, license: check, status: review, desc: "Traces every HTTP request your Python code makes."}
+
+  - {name: webcrack, category: JS deobfuscation, repo: j4k0xb/webcrack, lang: TypeScript, license: MIT, status: listed, desc: "Deobfuscates obfuscator.io output, unminifies, and unpacks webpack/browserify bundles."}
+  - {name: synchrony, category: JS deobfuscation, repo: relative/synchrony, lang: TypeScript, license: check, status: listed, desc: "Cleaner and deobfuscator for javascript-obfuscator output."}
+  - {name: javascript-deobfuscator, category: JS deobfuscation, repo: ben-sb/javascript-deobfuscator, lang: TypeScript, license: check, status: listed, desc: "General-purpose deobfuscator behind deobfuscate.io."}
+  - {name: de4js, category: JS deobfuscation, repo: lelinhtinh/de4js, lang: JavaScript, license: MIT, status: review, desc: "Web-based deobfuscator and unpacker (packer, JSFuck, obfuscator.io)."}
+  - {name: jd, category: JS deobfuscation, repo: ejfkdev/jd, lang: Go, license: check, status: review, desc: "Go port of webcrack and synchrony as one binary."}
+
+  - {name: mdream, category: HTML to Markdown, repo: harlan-zw/mdream, lang: TypeScript, license: MIT, status: listed, desc: "Zero-dependency, LLM-tuned HTML to Markdown converter with a crawler CLI."}
+  - {name: html-to-markdown, category: HTML to Markdown, repo: xberg-io/html-to-markdown, lang: Rust, license: MIT, status: listed, desc: "Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too."}
+  - {name: dom-to-semantic-markdown, category: HTML to Markdown, repo: romansky/dom-to-semantic-markdown, lang: TypeScript, license: MIT, status: listed, desc: "DOM to semantic Markdown optimised for LLMs, with a CLI."}
+  - {name: Trafilatura, category: HTML to Markdown, repo: adbar/trafilatura, lang: Python, license: Apache-2.0, status: listed, desc: "Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML."}
+  - {name: Readability.js, category: HTML to Markdown, repo: mozilla/readability, lang: JavaScript, license: Apache-2.0, status: listed, desc: "Mozilla's article extractor, the engine behind Firefox Reader View."}
+  - {name: markdowner, category: HTML to Markdown, repo: dhravya/markdowner, lang: TypeScript, license: check, status: review, desc: "Service that turns any site into LLM-ready Markdown."}
+  - {name: extruct, category: Parsing & cleaning, repo: scrapinghub/extruct, lang: Python, license: BSD-3, status: listed, desc: "Pulls JSON-LD, microdata, OpenGraph and RDFa out of HTML. Often the easiest data on the page."}
+  - {name: price-parser, category: Parsing & cleaning, repo: scrapinghub/price-parser, lang: Python, license: BSD-3, status: listed, desc: "Extracts amount and currency from messy price strings."}
+  - {name: dateparser, category: Parsing & cleaning, repo: scrapinghub/dateparser, lang: Python, license: BSD-3, status: listed, desc: "Parses human dates in 200+ languages (\"2 days ago\", \"le 3 mars\")."}
+  - {name: chompjs, category: Parsing & cleaning, repo: Nykakin/chompjs, lang: Python, license: MIT, status: listed, desc: "Parses JavaScript objects inside <script> tags into Python dicts."}
+  - {name: html-text, category: Parsing & cleaning, repo: zytedata/html-text, lang: Python, license: MIT, status: listed, desc: "Clean, whitespace-aware text extraction from HTML."}
+  - {name: w3lib, category: Parsing & cleaning, repo: scrapy/w3lib, lang: Python, license: BSD-3, status: review, desc: "URL and HTML helpers. Borderline core library."}
+  - {name: parsel, category: Parsing & cleaning, repo: scrapy/parsel, lang: Python, license: BSD-3, status: review, desc: "Scrapy's selector library. Borderline core library."}
+
+  - {name: Protego, category: Crawl helpers, repo: scrapy/protego, lang: Python, license: BSD-3, status: listed, desc: "Modern robots.txt parser with wildcards, crawl-delay and sitemaps."}
+  - {name: ultimate-sitemap-parser, category: Crawl helpers, repo: GateNLP/ultimate-sitemap-parser, lang: Python, license: check, status: listed, desc: "Finds and parses every sitemap on a site, including nested and gzipped ones."}
+  - {name: advertools, category: Crawl helpers, repo: eliasdabbas/advertools, lang: Python, license: MIT, status: review, desc: "SEO toolkit with sitemap/robots analysis and a Scrapy-based crawler."}
+  - {name: scrapy-playwright, category: Scrapy add-ons, repo: scrapy-plugins/scrapy-playwright, lang: Python, license: BSD-3, status: listed, desc: "Render JavaScript pages inside Scrapy spiders with Playwright."}
+  - {name: scrapy-impersonate, category: Scrapy add-ons, repo: jxlil/scrapy-impersonate, lang: Python, license: check, status: listed, desc: "Scrapy download handler that uses curl_cffi for TLS impersonation."}
+  - {name: scrapy-rotating-proxies, category: Scrapy add-ons, repo: TeamHG-Memex/scrapy-rotating-proxies, lang: Python, license: MIT, status: listed, desc: "Rotates proxies and benches dead ones automatically."}
+  - {name: Spidermon, category: Scrapy add-ons, repo: scrapinghub/spidermon, lang: Python, license: BSD-3, status: listed, desc: "Monitoring and data validation for Scrapy spiders, with alerts."}
+  - {name: ScrapydWeb, category: Scrapy add-ons, repo: my8100/scrapydweb, lang: Python, license: GPL-3.0, status: listed, desc: "Web UI for managing Scrapyd clusters, schedules and logs."}
+  - {name: scrapy-fake-useragent, category: Scrapy add-ons, repo: alecxe/scrapy-fake-useragent, lang: Python, license: MIT, status: review, desc: "Random realistic user-agent middleware."}
+  - {name: ScrapeOps Scrapy SDK, category: Scrapy add-ons, repo: ScrapeOps/scrapeops-scrapy-sdk, lang: Python, license: check, status: review, desc: "Free job monitoring and stats for Scrapy spiders. (Ours: decide whether to list.)"}
+  - {name: changedetection.io, category: Monitoring, repo: dgtlmoon/changedetection.io, lang: Python, license: Apache-2.0, status: listed, desc: "Self-hosted page change monitoring with browser steps and alerts."}
+
+  - {name: curlconverter, category: Dev utilities, repo: curlconverter/curlconverter, lang: TypeScript, license: MIT, status: listed, desc: "Turns a DevTools 'Copy as cURL' into Python, Node, Go and more."}
+  - {name: SelectorGadget, category: Dev utilities, repo: cantino/selectorgadget, lang: JavaScript, license: MIT, status: listed, desc: "Point-and-click CSS selector finder. Old, still useful."}
+
