@@ -13,6 +13,8 @@ from pathlib import Path
 
 import yaml
 
+from org_footer import badge_section_md, footer_md, load_org
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "tools.yml"
 README = ROOT / "README.md"
@@ -129,7 +131,8 @@ def build(data: dict, stats: dict) -> str:
     for s in data["sections"]:
         out.append(f"- [{s['title']}](#{anchor(s['title'])})")
     out.append("- [Not on this list (on purpose)](#not-on-this-list-on-purpose)")
-    out.append("- [Contributing](#contributing)\n")
+    out.append("- [Contributing](#contributing)")
+    out.append("- [Are you listed? Add the badge](#are-you-listed-add-the-badge)\n")
 
     # Sections
     for s in data["sections"]:
@@ -159,7 +162,10 @@ def build(data: dict, stats: dict) -> str:
             out.append("")
         out.append("<div align=\"right\"><a href=\"#contents\">↑ back to top</a></div>\n")
 
-    out.append(FOOTER)
+    org = load_org()
+    footer = FOOTER.replace("## Stay in the loop", badge_section_md(org, REPO) + "\n## Stay in the loop", 1)
+    out.append(footer)
+    out.append(footer_md(org, REPO) + "\n")
     return "\n".join(out)
 
 
