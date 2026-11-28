@@ -39,6 +39,7 @@ Old doesn't always mean broken (small, finished tools can go quiet), but anti-bo
 - [10. Dev utilities](#10-dev-utilities)
 - [Not on this list (on purpose)](#not-on-this-list-on-purpose)
 - [Contributing](#contributing)
+- [Are you listed? Add the badge](#are-you-listed-add-the-badge)
 
 ## 1. Recon: what's protecting this site?
 
@@ -238,6 +239,26 @@ Check each project's licence before you ship it: several here are GPL or AGPL.
 Know a tool that belongs here? Add it to [`data/tools.yml`](data/tools.yml) and open a PR.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for what gets in and what doesn't. Please don't edit this README by hand: it's generated.
 
+## Are you listed? Add the badge
+
+If your project is on this list, show it off in your README:
+
+[![Listed in Awesome Scraping Tools](https://img.shields.io/badge/listed%20in-Awesome%20Scraping%20Tools-2F64F7?labelColor=111A2D)](https://github.com/The-Web-Scraping-Insider/awesome-scraping-tools)
+
+**Markdown**
+
+```markdown
+[![Listed in Awesome Scraping Tools](https://img.shields.io/badge/listed%20in-Awesome%20Scraping%20Tools-2F64F7?labelColor=111A2D)](https://github.com/The-Web-Scraping-Insider/awesome-scraping-tools)
+```
+
+**HTML**
+
+```html
+<a href="https://github.com/The-Web-Scraping-Insider/awesome-scraping-tools"><img src="https://img.shields.io/badge/listed%20in-Awesome%20Scraping%20Tools-2F64F7?labelColor=111A2D" alt="Listed in Awesome Scraping Tools"></a>
+```
+
+<sub>Prefer a bigger badge? Add <code>&amp;style=for-the-badge</code> to the image URL.</sub>
+
 ## Stay in the loop
 
 Get one useful scraping tool, technique or AMA insight in your inbox every week:
@@ -246,3 +267,25 @@ Get one useful scraping tool, technique or AMA insight in your inbox every week:
 ---
 
 <sub>Licensed [CC0](LICENSE). Generated from `data/tools.yml` by `scripts/build_readme.py`; stats refreshed weekly by `scripts/update_stats.py`.</sub>
+
+<!-- ORG-FOOTER:START - generated from shared/org.yml (canonical copy in The-Web-Scraping-Insider/.github); don't edit here -->
+
+---
+
+<div align="center">
+
+### More from [The Web Scraping Insider](https://github.com/The-Web-Scraping-Insider)
+
+| Project | What it is |
+|---|---|
+| [**Awesome Web Scraping Skills**](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) | Agent Skills that teach AI agents to scrape, ranked daily |
+| [**Awesome Web Scraping MCP Servers**](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-mcp-servers) | MCP servers for fetching pages, driving browsers and extracting data, ranked daily |
+| [**Web Scraping Expert AMAs**](https://github.com/The-Web-Scraping-Insider/web-scraping-expert-amas) | Transcripts and a Q&A dataset from our expert AMAs on r/WebScrapingInsider |
+
+📬 [Newsletter](https://thewebscrapinginsider.beehiiv.com?utm_source=awesome-scraping-tools&utm_medium=github&utm_campaign=org-footer) · 💬 [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) · 🧭 [Hub](https://scrapeops.io/web-scraping-insider/?utm_source=awesome-scraping-tools&utm_medium=github&utm_campaign=org-footer) · 🐙 [All our repos](https://github.com/The-Web-Scraping-Insider)
+
+<sub>Built and maintained by the team at <a href="https://scrapeops.io/?utm_source=awesome-scraping-tools&utm_medium=github&utm_campaign=org-footer">ScrapeOps</a>.</sub>
+
+</div>
+
+<!-- ORG-FOOTER:END -->

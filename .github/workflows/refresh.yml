@@ -19,6 +19,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      - name: Sync shared org footer from the .github repo
+        run: python scripts/org_footer.py sync
       - name: Fetch repo stats
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -26,7 +28,7 @@ jobs:
       - run: python scripts/build_readme.py
       - name: Commit if changed
         run: |
-          git add data/stats.json README.md
+          git add data/stats.json README.md shared/org.yml
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
