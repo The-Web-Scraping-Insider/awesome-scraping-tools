@@ -49,7 +49,7 @@ Work out which anti-bot vendor, CAPTCHA and tech stack you're up against before 
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**Scrapfly Anti-bot Detector**](https://github.com/scrapfly/Antibot-Detector) | Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target. | JavaScript | NPOSL-3.0 | ⭐ 635 | 🟢 Nov 2026 |
+| [**Scrapfly Anti-bot Detector**](https://github.com/scrapfly/Antibot-Detector) | Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target. | JavaScript | NPOSL-3.0 | ⭐ 636 | 🟢 Nov 2026 |
 
 ### Tech detection
 
@@ -67,11 +67,11 @@ Fingerprint and bot-detection test pages. Point your scraper at these and see wh
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
 | [**CreepJS**](https://github.com/abrahamjuliot/creepjs) | Exposes leaks and lies in spoofed browser fingerprints. The standard benchmark for stealth setups (only the GitHub Pages deploy is official). | JavaScript | MIT | ⭐ 2.6k | 🟢 Jun 2026 |
-| [**rebrowser-bot-detector**](https://github.com/rebrowser/rebrowser-bot-detector) | Modern tests for Puppeteer/Playwright automation leaks (Runtime.enable, CDP, sourceURL). | JavaScript | ? | ⭐ 166 | 🟢 Oct 2026 |
+| [**rebrowser-bot-detector**](https://github.com/rebrowser/rebrowser-bot-detector) | Modern tests for Puppeteer/Playwright automation leaks (Runtime.enable, CDP, sourceURL). | JavaScript | ? | ⭐ 167 | 🟢 Oct 2026 |
 | [**Brotector**](https://github.com/kaliiiiiiiiii/brotector) | Aggressive webdriver/CDP detector. A good stress test for stealth browsers. | JavaScript | MIT | ⭐ 283 | 🗄️ Archived |
 | [**BotD**](https://github.com/fingerprintjs/botd) | FingerprintJS's open-source client-side bot detection. Run your scraper against it to see what gets flagged. | TypeScript | MIT | ⭐ 1.5k | 🟢 Nov 2026 |
 | [**FPScanner**](https://github.com/antoinevastel/fpscanner) | Self-hosted fingerprinting and bot detection library by Antoine Vastel. | JavaScript | MIT | ⭐ 803 | 🟢 Aug 2026 |
-| [**TrackMe**](https://github.com/pagpeter/TrackMe) | The server behind tls.peet.ws. Echoes your TLS (JA3/JA4) and HTTP/2 fingerprint; self-hostable. | Go | GPL-3.0 | ⭐ 481 | 🟢 Aug 2026 |
+| [**TrackMe**](https://github.com/pagpeter/TrackMe) | The server behind tls.peet.ws. Echoes your TLS (JA3/JA4) and HTTP/2 fingerprint; self-hostable. | Go | GPL-3.0 | ⭐ 483 | 🟢 Aug 2026 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -106,7 +106,7 @@ Self-hosted solvers for JS challenges and CAPTCHAs.
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | Proxy server that solves Cloudflare JS challenges in a real browser and hands back cookies and HTML. | Python | MIT | ⭐ 16.3k | 🟢 Oct 2026 |
+| [**FlareSolverr**](https://github.com/FlareSolverr/FlareSolverr) | Proxy server that solves Cloudflare JS challenges in a real browser and hands back cookies and HTML. | Python | MIT | ⭐ 16.4k | 🟢 Oct 2026 |
 | [**Byparr**](https://github.com/ThePhaseless/Byparr) | Drop-in FlareSolverr alternative built on SeleniumBase and FastAPI. | Python | GPL-3.0 | ⭐ 2.1k | 🟢 Nov 2026 |
 | [**ddddocr**](https://github.com/sml2h3/ddddocr) | Offline OCR for image and slider CAPTCHAs. No API keys. | Python | MIT | ⭐ 15k | 🟡 Mar 2026 |
 
@@ -130,7 +130,7 @@ Intercept traffic, then turn it into something you can call directly. Usually fa
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**mitmproxy**](https://github.com/mitmproxy/mitmproxy) | Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs. | Python | MIT | ⭐ 47.2k | 🟢 Nov 2026 |
+| [**mitmproxy**](https://github.com/mitmproxy/mitmproxy) | Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs. | Python | MIT | ⭐ 47.3k | 🟢 Nov 2026 |
 | [**HTTP Toolkit**](https://github.com/httptoolkit/httptoolkit) | GUI HTTPS debugger with one-click interception for browsers, Docker and Android. | TypeScript | AGPL-3.0 | ⭐ 3.7k | 🟡 Feb 2026 |
 | [**mitmproxy2swagger**](https://github.com/alufers/mitmproxy2swagger) | Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API. | Python | MIT | ⭐ 9.7k | 🟢 Jun 2026 |
 
@@ -157,16 +157,16 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
 | [**mdream**](https://github.com/harlan-zw/mdream) | Zero-dependency, LLM-tuned HTML to Markdown converter with a crawler CLI. | TypeScript | MIT | ⭐ 1k | 🟢 Nov 2026 |
-| [**html-to-markdown**](https://github.com/xberg-io/html-to-markdown) | Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too. | Rust | MIT | ⭐ 890 | 🟢 Nov 2026 |
+| [**html-to-markdown**](https://github.com/xberg-io/html-to-markdown) | Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too. | Rust | MIT | ⭐ 891 | 🟢 Nov 2026 |
 | [**dom-to-semantic-markdown**](https://github.com/romansky/dom-to-semantic-markdown) | DOM to semantic Markdown optimised for LLMs, with a CLI. | TypeScript | MIT | ⭐ 1k | 🟡 May 2025 |
-| [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | ⭐ 7.2k | 🟢 Nov 2026 |
+| [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | ⭐ 7.3k | 🟢 Nov 2026 |
 | [**Readability.js**](https://github.com/mozilla/readability) | Mozilla's article extractor, the engine behind Firefox Reader View. | JavaScript | Apache-2.0 | ⭐ 11.6k | 🟢 Jul 2026 |
 
 ### Parsing & cleaning
 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
-| [**extruct**](https://github.com/scrapinghub/extruct) | Pulls JSON-LD, microdata, OpenGraph and RDFa out of HTML. Often the easiest data on the page. | Python | BSD-3 | ⭐ 986 | 🟢 Oct 2026 |
+| [**extruct**](https://github.com/scrapinghub/extruct) | Pulls JSON-LD, microdata, OpenGraph and RDFa out of HTML. Often the easiest data on the page. | Python | BSD-3 | ⭐ 987 | 🟢 Oct 2026 |
 | [**price-parser**](https://github.com/scrapinghub/price-parser) | Extracts amount and currency from messy price strings. | Python | BSD-3 | ⭐ 352 | 🟢 Nov 2026 |
 | [**dateparser**](https://github.com/scrapinghub/dateparser) | Parses human dates in 200+ languages ("2 days ago", "le 3 mars"). | Python | BSD-3 | ⭐ 2.9k | 🟢 Nov 2026 |
 | [**chompjs**](https://github.com/Nykakin/chompjs) | Parses JavaScript objects inside <script> tags into Python dicts. | Python | MIT | ⭐ 221 | 🟢 Oct 2026 |
@@ -191,7 +191,7 @@ Add-ons for running crawls politely and keeping them healthy.
 |---|---|---|---|---:|---|
 | [**scrapy-playwright**](https://github.com/scrapy-plugins/scrapy-playwright) | Render JavaScript pages inside Scrapy spiders with Playwright. | Python | BSD-3 | ⭐ 1.5k | 🟢 Nov 2026 |
 | [**scrapy-impersonate**](https://github.com/jxlil/scrapy-impersonate) | Scrapy download handler that uses curl_cffi for TLS impersonation. | Python | MIT | ⭐ 243 | 🟢 Nov 2026 |
-| [**scrapy-rotating-proxies**](https://github.com/TeamHG-Memex/scrapy-rotating-proxies) | Rotates proxies and benches dead ones automatically. | Python | MIT | ⭐ 773 | 🟡 Apr 2026 |
+| [**scrapy-rotating-proxies**](https://github.com/TeamHG-Memex/scrapy-rotating-proxies) | Rotates proxies and benches dead ones automatically. | Python | MIT | ⭐ 771 | 🟡 Apr 2026 |
 | [**Spidermon**](https://github.com/scrapinghub/spidermon) | Monitoring and data validation for Scrapy spiders, with alerts. | Python | BSD-3 | ⭐ 564 | 🟢 Oct 2026 |
 | [**ScrapydWeb**](https://github.com/my8100/scrapydweb) | Web UI for managing Scrapyd clusters, schedules and logs. | Python | GPL-3.0 | ⭐ 3.4k | 🔴 Feb 2025 |
 
