@@ -67,6 +67,8 @@ tools:
   - {name: curl_cffi, category: TLS / HTTP impersonation, repo: lexiforest/curl_cffi, lang: Python, license: MIT, status: listed, desc: "requests-style Python client on curl-impersonate, with HTTP/2, HTTP/3, websockets and async."}
   - {name: tls-client, category: TLS / HTTP impersonation, repo: bogdanfinn/tls-client, lang: Go, license: check, status: listed, desc: "Go HTTP client with browser TLS profiles, plus Python and Node wrappers."}
   - {name: rnet, category: TLS / HTTP impersonation, repo: 0x676e67/rnet, lang: Rust/Python, license: check, status: listed, desc: "Python bindings for a fast Rust HTTP client with browser impersonation."}
+  - {name: impit, category: TLS / HTTP impersonation, repo: apify/impit, lang: Rust/Node/Python, license: Apache-2.0, status: listed, desc: "Rust HTTP client from Apify with patched rustls that matches Chrome and Firefox TLS and HTTP/2/3 fingerprints. Ships Node and Python bindings, so you get impersonation without curl."}
+  - {name: httpcloak, category: TLS / HTTP impersonation, repo: sardanioss/httpcloak, lang: Go, license: MIT, status: listed, desc: "Go HTTP client that copies Chrome, Firefox and Safari TLS (JA3/JA4), HTTP/2 settings and header order, with HTTP/3, sessions and proxy support. A newer alternative to tls-client."}
   - {name: hrequests, category: TLS / HTTP impersonation, repo: daijro/hrequests, lang: Python, license: check, status: review, desc: "requests replacement with TLS impersonation and a headless-browser fallback."}
   - {name: fingerprint-suite, category: Headers & fingerprints, repo: apify/fingerprint-suite, lang: TypeScript, license: Apache-2.0, status: listed, desc: "Apify's header-generator, fingerprint-generator and fingerprint-injector, modelled on real traffic."}
   - {name: BrowserForge, category: Headers & fingerprints, repo: daijro/browserforge, lang: Python, license: Apache-2.0, status: listed, desc: "Python reimplementation of fingerprint-suite. Realistic headers and fingerprints in about 0.1 ms."}
@@ -91,12 +93,14 @@ tools:
 
   - {name: mubeng, category: Proxy tools, repo: mubeng/mubeng, lang: Go, license: Apache-2.0, status: listed, desc: "Fast proxy checker and IP rotator that runs as a local rotating proxy."}
   - {name: proxy-scraper-checker, category: Proxy tools, repo: monosans/proxy-scraper-checker, lang: Rust, license: MIT, status: listed, desc: "Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained."}
+  - {name: Rota, category: Proxy tools, repo: alpkeskin/rota, lang: Go, license: Apache-2.0, status: listed, desc: "Self-hosted rotating proxy server with health checks, rotation strategies and a web dashboard. Point your scraper at one endpoint and let it manage the pool."}
   - {name: proxy.py, category: Proxy tools, repo: abhinavsingh/proxy.py, lang: Python, license: BSD-3, status: listed, desc: "Lightweight, pluggable proxy server. Handy for custom rotation or header logic."}
   - {name: ProxyBroker, category: Proxy tools, repo: constverum/ProxyBroker, lang: Python, license: Apache-2.0, status: review, desc: "Finds, checks and serves public proxies. Stale; a proxybroker2 fork exists."}
 
   - {name: mitmproxy, category: API discovery & interception, repo: mitmproxy/mitmproxy, lang: Python, license: MIT, status: listed, desc: "Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs."}
   - {name: HTTP Toolkit, category: API discovery & interception, repo: httptoolkit/httptoolkit, lang: TypeScript, license: AGPL-3.0, status: listed, desc: "GUI HTTPS debugger with one-click interception for browsers, Docker and Android."}
   - {name: mitmproxy2swagger, category: API discovery & interception, repo: alufers/mitmproxy2swagger, lang: Python, license: MIT, status: listed, desc: "Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API."}
+  - {name: Reverse API Engineer, category: API discovery & interception, repo: kalil0321/reverse-api-engineer, lang: Python, license: MIT, status: listed, desc: "Records browser traffic (manually or via an AI coding agent) and generates a typed client for the endpoints a site actually calls. Python, TypeScript, Go and other output languages."}
   - {name: mitm2openapi, category: API discovery & interception, repo: Arkptz/mitm2openapi, lang: Rust, license: check, status: review, desc: "Single-binary Rust rewrite of mitmproxy2swagger."}
   - {name: Integuru, category: API discovery & interception, repo: Integuru-AI/Integuru, lang: Python, license: check, status: review, desc: "Reads a HAR file and generates code that calls the site's internal APIs."}
   - {name: httpdbg, category: API discovery & interception, repo: cle-b/httpdbg, lang: Python, license: check, status: review, desc: "Traces every HTTP request your Python code makes."}
@@ -104,12 +108,14 @@ tools:
   - {name: webcrack, category: JS deobfuscation, repo: j4k0xb/webcrack, lang: TypeScript, license: MIT, status: listed, desc: "Deobfuscates obfuscator.io output, unminifies, and unpacks webpack/browserify bundles."}
   - {name: synchrony, category: JS deobfuscation, repo: relative/synchrony, lang: TypeScript, license: check, status: listed, desc: "Cleaner and deobfuscator for javascript-obfuscator output."}
   - {name: javascript-deobfuscator, category: JS deobfuscation, repo: ben-sb/javascript-deobfuscator, lang: TypeScript, license: check, status: listed, desc: "General-purpose deobfuscator behind deobfuscate.io."}
+  - {name: REstringer, category: JS deobfuscation, repo: HumanSecurity/restringer, lang: JavaScript, license: MIT, status: listed, desc: "Detects the obfuscation type and applies 40+ safe and sandboxed passes to recover strings and simplify control flow. Useful on anti-bot scripts that webcrack does not fully unpack."}
   - {name: de4js, category: JS deobfuscation, repo: lelinhtinh/de4js, lang: JavaScript, license: MIT, status: review, desc: "Web-based deobfuscator and unpacker (packer, JSFuck, obfuscator.io)."}
   - {name: jd, category: JS deobfuscation, repo: ejfkdev/jd, lang: Go, license: check, status: review, desc: "Go port of webcrack and synchrony as one binary."}
 
   - {name: mdream, category: HTML to Markdown, repo: harlan-zw/mdream, lang: TypeScript, license: MIT, status: listed, desc: "Zero-dependency, LLM-tuned HTML to Markdown converter with a crawler CLI."}
   - {name: html-to-markdown, category: HTML to Markdown, repo: xberg-io/html-to-markdown, lang: Rust, license: MIT, status: listed, desc: "Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too."}
   - {name: dom-to-semantic-markdown, category: HTML to Markdown, repo: romansky/dom-to-semantic-markdown, lang: TypeScript, license: MIT, status: listed, desc: "DOM to semantic Markdown optimised for LLMs, with a CLI."}
+  - {name: html-to-markdown (Go), category: HTML to Markdown, repo: JohannesKaufmann/html-to-markdown, lang: Go, license: MIT, status: listed, desc: "Go library and CLI that converts HTML, or whole pages, to clean Markdown with plugin rules. Handy for Go scrapers feeding pages to LLMs."}
   - {name: Trafilatura, category: HTML to Markdown, repo: adbar/trafilatura, lang: Python, license: Apache-2.0, status: listed, desc: "Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML."}
   - {name: Readability.js, category: HTML to Markdown, repo: mozilla/readability, lang: JavaScript, license: Apache-2.0, status: listed, desc: "Mozilla's article extractor, the engine behind Firefox Reader View."}
   - {name: markdowner, category: HTML to Markdown, repo: dhravya/markdowner, lang: TypeScript, license: check, status: review, desc: "Service that turns any site into LLM-ready Markdown."}

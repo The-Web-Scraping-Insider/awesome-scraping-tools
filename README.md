@@ -7,7 +7,7 @@ Recon, stealth, unblocking, API discovery, deobfuscation, cleaning and monitorin
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Tools](https://img.shields.io/badge/tools-48-blue.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-54-blue.svg)](#contents)
 [![Newsletter](https://img.shields.io/badge/newsletter-Web%20Scraping%20Insider-orange.svg)](https://thewebscrapinginsider.beehiiv.com)
 
 </div>
@@ -89,6 +89,8 @@ Match a real browser's TLS handshake, HTTP/2 settings and headers without runnin
 | [**curl_cffi**](https://github.com/lexiforest/curl_cffi) | requests-style Python client on curl-impersonate, with HTTP/2, HTTP/3, websockets and async. | Python | MIT | ⭐ 6.9k | 🟢 Nov 2026 |
 | [**tls-client**](https://github.com/bogdanfinn/tls-client) | Go HTTP client with browser TLS profiles, plus Python and Node wrappers. | Go | BSD-3-Clause | ⭐ 2k | 🟢 Nov 2026 |
 | [**rnet**](https://github.com/0x676e67/rnet) | Python bindings for a fast Rust HTTP client with browser impersonation. | Rust/Python | Apache-2.0 | ⭐ 1.5k | 🟢 Nov 2026 |
+| [**impit**](https://github.com/apify/impit) | Rust HTTP client from Apify with patched rustls that matches Chrome and Firefox TLS and HTTP/2/3 fingerprints. Ships Node and Python bindings, so you get impersonation without curl. | Rust/Node/Python | Apache-2.0 | ![stars](https://img.shields.io/github/stars/apify/impit?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/apify/impit?style=flat-square&label=) |
+| [**httpcloak**](https://github.com/sardanioss/httpcloak) | Go HTTP client that copies Chrome, Firefox and Safari TLS (JA3/JA4), HTTP/2 settings and header order, with HTTP/3, sessions and proxy support. A newer alternative to tls-client. | Go | MIT | ![stars](https://img.shields.io/github/stars/sardanioss/httpcloak?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/sardanioss/httpcloak?style=flat-square&label=) |
 
 ### Headers & fingerprints
 
@@ -120,6 +122,7 @@ Check, rotate and run your own proxy layer.
 |---|---|---|---|---:|---|
 | [**mubeng**](https://github.com/mubeng/mubeng) | Fast proxy checker and IP rotator that runs as a local rotating proxy. | Go | Apache-2.0 | ⭐ 2.8k | 🟢 Sep 2026 |
 | [**proxy-scraper-checker**](https://github.com/monosans/proxy-scraper-checker) | Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained. | Rust | MIT | ⭐ 1.4k | 🟢 Nov 2026 |
+| [**Rota**](https://github.com/alpkeskin/rota) | Self-hosted rotating proxy server with health checks, rotation strategies and a web dashboard. Point your scraper at one endpoint and let it manage the pool. | Go | Apache-2.0 | ![stars](https://img.shields.io/github/stars/alpkeskin/rota?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/alpkeskin/rota?style=flat-square&label=) |
 | [**proxy.py**](https://github.com/abhinavsingh/proxy.py) | Lightweight, pluggable proxy server. Handy for custom rotation or header logic. | Python | BSD-3 | ⭐ 3.6k | 🔴 Mar 2025 |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
@@ -133,6 +136,7 @@ Intercept traffic, then turn it into something you can call directly. Usually fa
 | [**mitmproxy**](https://github.com/mitmproxy/mitmproxy) | Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs. | Python | MIT | ⭐ 47.3k | 🟢 Nov 2026 |
 | [**HTTP Toolkit**](https://github.com/httptoolkit/httptoolkit) | GUI HTTPS debugger with one-click interception for browsers, Docker and Android. | TypeScript | AGPL-3.0 | ⭐ 3.7k | 🟡 Feb 2026 |
 | [**mitmproxy2swagger**](https://github.com/alufers/mitmproxy2swagger) | Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API. | Python | MIT | ⭐ 9.7k | 🟢 Jun 2026 |
+| [**Reverse API Engineer**](https://github.com/kalil0321/reverse-api-engineer) | Records browser traffic (manually or via an AI coding agent) and generates a typed client for the endpoints a site actually calls. Python, TypeScript, Go and other output languages. | Python | MIT | ![stars](https://img.shields.io/github/stars/kalil0321/reverse-api-engineer?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/kalil0321/reverse-api-engineer?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -145,6 +149,7 @@ Deobfuscate and unpack the scripts that generate tokens and sensor data.
 | [**webcrack**](https://github.com/j4k0xb/webcrack) | Deobfuscates obfuscator.io output, unminifies, and unpacks webpack/browserify bundles. | TypeScript | MIT | ⭐ 3.1k | 🟢 Nov 2026 |
 | [**synchrony**](https://github.com/relative/synchrony) | Cleaner and deobfuscator for javascript-obfuscator output. | TypeScript | GPL-3.0 | ⭐ 1.3k | 🟢 Jul 2026 |
 | [**javascript-deobfuscator**](https://github.com/ben-sb/javascript-deobfuscator) | General-purpose deobfuscator behind deobfuscate.io. | TypeScript | Apache-2.0 | ⭐ 1.2k | 🟡 Jul 2025 |
+| [**REstringer**](https://github.com/HumanSecurity/restringer) | Detects the obfuscation type and applies 40+ safe and sandboxed passes to recover strings and simplify control flow. Useful on anti-bot scripts that webcrack does not fully unpack. | JavaScript | MIT | ![stars](https://img.shields.io/github/stars/HumanSecurity/restringer?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/HumanSecurity/restringer?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -159,6 +164,7 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 | [**mdream**](https://github.com/harlan-zw/mdream) | Zero-dependency, LLM-tuned HTML to Markdown converter with a crawler CLI. | TypeScript | MIT | ⭐ 1k | 🟢 Nov 2026 |
 | [**html-to-markdown**](https://github.com/xberg-io/html-to-markdown) | Fast Rust converter with Python, Node, Go, PHP and WASM bindings. Extracts metadata too. | Rust | MIT | ⭐ 891 | 🟢 Nov 2026 |
 | [**dom-to-semantic-markdown**](https://github.com/romansky/dom-to-semantic-markdown) | DOM to semantic Markdown optimised for LLMs, with a CLI. | TypeScript | MIT | ⭐ 1k | 🟡 May 2025 |
+| [**html-to-markdown (Go)**](https://github.com/JohannesKaufmann/html-to-markdown) | Go library and CLI that converts HTML, or whole pages, to clean Markdown with plugin rules. Handy for Go scrapers feeding pages to LLMs. | Go | MIT | ![stars](https://img.shields.io/github/stars/JohannesKaufmann/html-to-markdown?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/JohannesKaufmann/html-to-markdown?style=flat-square&label=) |
 | [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | ⭐ 7.3k | 🟢 Nov 2026 |
 | [**Readability.js**](https://github.com/mozilla/readability) | Mozilla's article extractor, the engine behind Firefox Reader View. | JavaScript | Apache-2.0 | ⭐ 11.6k | 🟢 Jul 2026 |
 
