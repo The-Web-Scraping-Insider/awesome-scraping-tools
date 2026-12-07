@@ -3,37 +3,49 @@
     "archived": false,
     "last_commit": "2026-11-24",
     "license": "Apache-2.0",
-    "stars": 1532
+    "stars": 1538
   },
   "Arkptz/mitm2openapi": {
     "archived": false,
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "MIT",
-    "stars": 6
+    "stars": 7
   },
   "FlareSolverr/FlareSolverr": {
     "archived": false,
     "last_commit": "2026-10-24",
     "license": "MIT",
-    "stars": 16358
+    "stars": 16424
   },
   "FoxIO-LLC/ja4": {
     "archived": false,
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-02",
     "license": null,
-    "stars": 2190
+    "stars": 2200
   },
   "GateNLP/ultimate-sitemap-parser": {
     "archived": false,
     "last_commit": "2026-11-26",
     "license": "GPL-3.0",
-    "stars": 258
+    "stars": 259
+  },
+  "HumanSecurity/restringer": {
+    "archived": false,
+    "last_commit": "2025-12-07",
+    "license": "MIT",
+    "stars": 624
   },
   "Integuru-AI/Integuru": {
     "archived": false,
     "last_commit": "2026-05-26",
     "license": "AGPL-3.0",
     "stars": 4803
+  },
+  "JohannesKaufmann/html-to-markdown": {
+    "archived": false,
+    "last_commit": "2026-06-07",
+    "license": "MIT",
+    "stars": 3853
   },
   "Kaliiiiiiiiii-Vinyzu/CDP-Patches": {
     "archived": true,
@@ -45,13 +57,13 @@
     "archived": false,
     "last_commit": "2026-11-12",
     "license": "Apache-2.0",
-    "stars": 5305
+    "stars": 5365
   },
   "Nykakin/chompjs": {
     "archived": false,
     "last_commit": "2026-10-27",
     "license": "MIT",
-    "stars": 221
+    "stars": 222
   },
   "ScrapeOps/scrapeops-scrapy-sdk": {
     "archived": false,
@@ -67,29 +79,29 @@
   },
   "ThePhaseless/Byparr": {
     "archived": false,
-    "last_commit": "2026-11-09",
+    "last_commit": "2026-12-03",
     "license": "GPL-3.0",
-    "stars": 2141
+    "stars": 2164
   },
   "Theyka/Turnstile-Solver": {
     "archived": false,
     "last_commit": "2025-08-02",
     "license": null,
-    "stars": 991
+    "stars": 993
   },
   "Vinyzu/Botright": {
     "archived": false,
     "last_commit": "2026-11-10",
     "license": "GPL-3.0",
-    "stars": 1049
+    "stars": 1051
   },
   "Xetera/ghost-cursor": {
     "archived": false,
     "last_commit": "2026-08-04",
     "license": "MIT",
-    "stars": 1641
+    "stars": 1648
   },
-  "_updated": "2026-11-30",
+  "_updated": "2026-12-07",
   "abhinavsingh/proxy.py": {
     "archived": false,
     "last_commit": "2025-03-23",
@@ -100,13 +112,13 @@
     "archived": false,
     "last_commit": "2026-06-11",
     "license": "MIT",
-    "stars": 2562
+    "stars": 2566
   },
   "adbar/trafilatura": {
     "archived": false,
-    "last_commit": "2026-11-27",
+    "last_commit": "2026-12-07",
     "license": "Apache-2.0",
-    "stars": 7267
+    "stars": 7304
   },
   "alecxe/scrapy-fake-useragent": {
     "archived": false,
@@ -114,23 +126,35 @@
     "license": "MIT",
     "stars": 684
   },
+  "alpkeskin/rota": {
+    "archived": false,
+    "last_commit": "2026-12-02",
+    "license": "Apache-2.0",
+    "stars": 780
+  },
   "alufers/mitmproxy2swagger": {
     "archived": false,
     "last_commit": "2026-06-24",
     "license": null,
-    "stars": 9740
+    "stars": 9753
   },
   "antoinevastel/fpscanner": {
     "archived": false,
     "last_commit": "2026-08-05",
     "license": "MIT",
-    "stars": 803
+    "stars": 806
   },
   "apify/fingerprint-suite": {
     "archived": false,
-    "last_commit": "2026-11-24",
+    "last_commit": "2026-12-03",
     "license": "Apache-2.0",
-    "stars": 2688
+    "stars": 2701
+  },
+  "apify/impit": {
+    "archived": false,
+    "last_commit": "2026-12-07",
+    "license": "Apache-2.0",
+    "stars": 664
   },
   "ben-sb/javascript-deobfuscator": {
     "archived": false,
@@ -148,7 +172,7 @@
     "archived": false,
     "last_commit": "2026-11-29",
     "license": "BSD-3-Clause",
-    "stars": 1956
+    "stars": 1966
   },
   "cantino/selectorgadget": {
     "archived": false,
@@ -166,25 +190,25 @@
     "archived": false,
     "last_commit": "2019-03-13",
     "license": "Apache-2.0",
-    "stars": 4176
+    "stars": 4178
   },
   "curlconverter/curlconverter": {
     "archived": false,
     "last_commit": "2026-03-10",
     "license": "MIT",
-    "stars": 8181
+    "stars": 8180
   },
   "daijro/browserforge": {
     "archived": false,
     "last_commit": "2026-10-29",
     "license": "Apache-2.0",
-    "stars": 1305
+    "stars": 1311
   },
   "daijro/camoufox": {
     "archived": false,
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-04",
     "license": "MPL-2.0",
-    "stars": 14010
+    "stars": 14267
   },
   "daijro/hrequests": {
     "archived": false,
@@ -196,19 +220,19 @@
     "archived": false,
     "last_commit": "2026-11-16",
     "license": "GPL-3.0",
-    "stars": 9415
+    "stars": 9430
   },
   "dgtlmoon/changedetection.io": {
     "archived": false,
-    "last_commit": "2026-11-30",
+    "last_commit": "2026-12-06",
     "license": "Apache-2.0",
-    "stars": 36146
+    "stars": 36277
   },
   "dhravya/markdowner": {
     "archived": false,
     "last_commit": "2024-07-21",
     "license": "MIT",
-    "stars": 2036
+    "stars": 2038
   },
   "ejfkdev/jd": {
     "archived": false,
@@ -220,7 +244,7 @@
     "archived": false,
     "last_commit": "2026-06-30",
     "license": "MIT",
-    "stars": 1508
+    "stars": 1510
   },
   "fake-useragent/fake-useragent": {
     "archived": true,
@@ -232,25 +256,25 @@
     "archived": false,
     "last_commit": "2026-11-12",
     "license": "MIT",
-    "stars": 1507
+    "stars": 1512
   },
   "germondai/trawl": {
     "archived": false,
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-06",
     "license": "AGPL-3.0",
-    "stars": 1247
+    "stars": 1272
   },
   "harlan-zw/mdream": {
     "archived": false,
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-07",
     "license": "MIT",
-    "stars": 1031
+    "stars": 1032
   },
   "httptoolkit/httptoolkit": {
     "archived": false,
     "last_commit": "2026-02-04",
     "license": null,
-    "stars": 3677
+    "stars": 3686
   },
   "j4k0xb/webcrack": {
     "archived": false,
@@ -270,107 +294,119 @@
     "license": "MIT",
     "stars": 283
   },
+  "kalil0321/reverse-api-engineer": {
+    "archived": false,
+    "last_commit": "2026-11-29",
+    "license": "MIT",
+    "stars": 5272
+  },
   "lelinhtinh/de4js": {
     "archived": true,
     "last_commit": "2021-11-12",
     "license": "MIT",
-    "stars": 1582
+    "stars": 1580
   },
   "lexiforest/curl-impersonate": {
     "archived": false,
-    "last_commit": "2026-11-27",
+    "last_commit": "2026-12-07",
     "license": "MIT",
-    "stars": 2920
+    "stars": 2930
   },
   "lexiforest/curl_cffi": {
     "archived": false,
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-07",
     "license": "MIT",
-    "stars": 6938
+    "stars": 6965
   },
   "mitmproxy/mitmproxy": {
     "archived": false,
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-12-05",
     "license": "MIT",
-    "stars": 47266
+    "stars": 47375
   },
   "monosans/proxy-scraper-checker": {
     "archived": false,
-    "last_commit": "2026-11-30",
+    "last_commit": "2026-12-07",
     "license": "MIT",
-    "stars": 1379
+    "stars": 1383
   },
   "mozilla/readability": {
     "archived": false,
     "last_commit": "2026-07-09",
     "license": "Apache-2.0",
-    "stars": 11568
+    "stars": 11577
   },
   "mubeng/mubeng": {
     "archived": false,
     "last_commit": "2026-09-09",
     "license": "Apache-2.0",
-    "stars": 2812
+    "stars": 2819
   },
   "my8100/scrapydweb": {
     "archived": false,
     "last_commit": "2025-02-19",
     "license": "GPL-3.0",
-    "stars": 3411
+    "stars": 3410
   },
   "pagpeter/TrackMe": {
     "archived": false,
-    "last_commit": "2026-08-26",
+    "last_commit": "2026-12-03",
     "license": "GPL-3.0",
-    "stars": 483
+    "stars": 485
   },
   "projectdiscovery/wappalyzergo": {
     "archived": false,
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-06",
     "license": "MIT",
-    "stars": 1140
+    "stars": 1141
   },
   "rebrowser/rebrowser-bot-detector": {
     "archived": false,
     "last_commit": "2026-10-19",
     "license": null,
-    "stars": 167
+    "stars": 168
   },
   "rebrowser/rebrowser-patches": {
     "archived": false,
     "last_commit": "2026-11-02",
     "license": "MIT",
-    "stars": 1482
+    "stars": 1490
   },
   "relative/synchrony": {
     "archived": false,
     "last_commit": "2026-07-07",
     "license": "GPL-3.0",
-    "stars": 1270
+    "stars": 1271
   },
   "riflosnake/HumanCursor": {
     "archived": false,
     "last_commit": "2024-11-28",
     "license": "MIT",
-    "stars": 557
+    "stars": 561
   },
   "romansky/dom-to-semantic-markdown": {
     "archived": false,
     "last_commit": "2025-05-21",
     "license": "MIT",
-    "stars": 1003
+    "stars": 1004
   },
   "rverton/webanalyze": {
     "archived": false,
     "last_commit": "2026-09-19",
     "license": "MIT",
-    "stars": 1195
+    "stars": 1198
+  },
+  "sardanioss/httpcloak": {
+    "archived": false,
+    "last_commit": "2026-11-14",
+    "license": "MIT",
+    "stars": 1405
   },
   "scrapfly/Antibot-Detector": {
     "archived": false,
     "last_commit": "2026-11-17",
     "license": null,
-    "stars": 636
+    "stars": 646
   },
   "scrapingforge/creepjs-bypass-tests": {
     "archived": false,
@@ -380,21 +416,21 @@
   },
   "scrapinghub/dateparser": {
     "archived": false,
-    "last_commit": "2026-11-18",
+    "last_commit": "2026-12-04",
     "license": "BSD-3-Clause",
-    "stars": 2866
+    "stars": 2868
   },
   "scrapinghub/extruct": {
     "archived": false,
     "last_commit": "2026-10-15",
     "license": "BSD-3-Clause",
-    "stars": 987
+    "stars": 991
   },
   "scrapinghub/price-parser": {
     "archived": false,
     "last_commit": "2026-11-02",
     "license": "BSD-3-Clause",
-    "stars": 352
+    "stars": 353
   },
   "scrapinghub/spidermon": {
     "archived": false,
@@ -404,25 +440,25 @@
   },
   "scrapy-plugins/scrapy-playwright": {
     "archived": false,
-    "last_commit": "2026-11-02",
+    "last_commit": "2026-12-04",
     "license": "BSD-3-Clause",
-    "stars": 1475
+    "stars": 1474
   },
   "scrapy/parsel": {
     "archived": false,
-    "last_commit": "2026-11-12",
+    "last_commit": "2026-12-01",
     "license": "BSD-3-Clause",
-    "stars": 1370
+    "stars": 1371
   },
   "scrapy/protego": {
     "archived": false,
-    "last_commit": "2026-11-18",
+    "last_commit": "2026-12-01",
     "license": "BSD-3-Clause",
-    "stars": 98
+    "stars": 100
   },
   "scrapy/w3lib": {
     "archived": false,
-    "last_commit": "2026-11-27",
+    "last_commit": "2026-12-01",
     "license": "BSD-3-Clause",
     "stars": 422
   },
@@ -430,29 +466,29 @@
     "archived": false,
     "last_commit": "2026-03-06",
     "license": "MIT",
-    "stars": 14988
+    "stars": 15007
   },
   "ultrafunkamsterdam/nodriver": {
     "archived": false,
     "last_commit": "2026-10-26",
     "license": "AGPL-3.0",
-    "stars": 4974
+    "stars": 4988
   },
   "ultrafunkamsterdam/undetected-chromedriver": {
     "archived": false,
     "last_commit": "2025-07-05",
     "license": "GPL-3.0",
-    "stars": 12918
+    "stars": 12927
   },
   "xberg-io/html-to-markdown": {
     "archived": false,
-    "last_commit": "2026-11-30",
+    "last_commit": "2026-12-07",
     "license": "MIT",
-    "stars": 891
+    "stars": 897
   },
   "zytedata/html-text": {
     "archived": false,
-    "last_commit": "2026-11-05",
+    "last_commit": "2026-12-04",
     "license": "MIT",
     "stars": 20
   }
