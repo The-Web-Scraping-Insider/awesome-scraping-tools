@@ -7,7 +7,7 @@ Recon, stealth, unblocking, API discovery, deobfuscation, cleaning and monitorin
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Tools](https://img.shields.io/badge/tools-54-blue.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-59-blue.svg)](#contents)
 [![Newsletter](https://img.shields.io/badge/newsletter-Web%20Scraping%20Insider-orange.svg)](https://thewebscrapinginsider.beehiiv.com)
 
 </div>
@@ -50,6 +50,7 @@ Work out which anti-bot vendor, CAPTCHA and tech stack you're up against before 
 | Tool | What it does | Lang | Licence | Stars | Last commit |
 |---|---|---|---|---:|---|
 | [**Scrapfly Anti-bot Detector**](https://github.com/scrapfly/Antibot-Detector) | Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target. | JavaScript | NPOSL-3.0 | ⭐ 646 | 🟢 Nov 2026 |
+| [**wafw00f**](https://github.com/EnableSecurity/wafw00f) | CLI that identifies the web application firewall in front of a site, such as Cloudflare, Imperva or PerimeterX. It can send attack-like requests when a normal one is inconclusive, so get permission before using it on a site you do not own. | Python | BSD-3-Clause | ![stars](https://img.shields.io/github/stars/EnableSecurity/wafw00f?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/EnableSecurity/wafw00f?style=flat-square&label=) |
 
 ### Tech detection
 
@@ -91,6 +92,8 @@ Match a real browser's TLS handshake, HTTP/2 settings and headers without runnin
 | [**rnet**](https://github.com/0x676e67/rnet) | Python bindings for a fast Rust HTTP client with browser impersonation. | Rust/Python | Apache-2.0 | ⭐ 1.5k | 🟢 Nov 2026 |
 | [**impit**](https://github.com/apify/impit) | Rust HTTP client from Apify with patched rustls that matches Chrome and Firefox TLS and HTTP/2/3 fingerprints. Ships Node and Python bindings, so you get impersonation without curl. | Rust/Node/Python | Apache-2.0 | ⭐ 664 | 🟢 Dec 2026 |
 | [**httpcloak**](https://github.com/sardanioss/httpcloak) | Go HTTP client that copies Chrome, Firefox and Safari TLS (JA3/JA4), HTTP/2 settings and header order, with HTTP/3, sessions and proxy support. A newer alternative to tls-client. | Go | MIT | ⭐ 1.4k | 🟢 Nov 2026 |
+| [**primp**](https://github.com/deedy5/primp) | Python HTTP client built in Rust that copies the TLS and HTTP/2 fingerprints of Chrome, Safari, Edge, Firefox or Opera. Pick a browser and OS profile, or a random one. | Rust/Python | MIT | ![stars](https://img.shields.io/github/stars/deedy5/primp?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/deedy5/primp?style=flat-square&label=) |
+| [**wreq-js**](https://github.com/sqdshguy/wreq-js) | Node.js HTTP client with Chrome and Firefox TLS and HTTP/2 fingerprints, cookie sessions, proxies and WebSockets. Lets JavaScript scrapers match a browser handshake without launching one. | TypeScript/Rust | MIT | ![stars](https://img.shields.io/github/stars/sqdshguy/wreq-js?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/sqdshguy/wreq-js?style=flat-square&label=) |
 
 ### Headers & fingerprints
 
@@ -150,6 +153,7 @@ Deobfuscate and unpack the scripts that generate tokens and sensor data.
 | [**synchrony**](https://github.com/relative/synchrony) | Cleaner and deobfuscator for javascript-obfuscator output. | TypeScript | GPL-3.0 | ⭐ 1.3k | 🟢 Jul 2026 |
 | [**javascript-deobfuscator**](https://github.com/ben-sb/javascript-deobfuscator) | General-purpose deobfuscator behind deobfuscate.io. | TypeScript | Apache-2.0 | ⭐ 1.2k | 🟡 Jul 2025 |
 | [**REstringer**](https://github.com/HumanSecurity/restringer) | Detects the obfuscation type and applies 40+ safe and sandboxed passes to recover strings and simplify control flow. Useful on anti-bot scripts that webcrack does not fully unpack. | JavaScript | MIT | ⭐ 624 | 🟡 Dec 2025 |
+| [**wakaru**](https://github.com/pionxzh/wakaru) | Splits webpack, esbuild, Browserify and Metro bundles into modules and rewrites minified or transpiled code as modern JavaScript. Helps when tracing how a site builds its API requests. | Rust | Apache-2.0 | ![stars](https://img.shields.io/github/stars/pionxzh/wakaru?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/pionxzh/wakaru?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -167,6 +171,7 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 | [**html-to-markdown (Go)**](https://github.com/JohannesKaufmann/html-to-markdown) | Go library and CLI that converts HTML, or whole pages, to clean Markdown with plugin rules. Handy for Go scrapers feeding pages to LLMs. | Go | MIT | ⭐ 3.9k | 🟢 Jun 2026 |
 | [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | ⭐ 7.3k | 🟢 Dec 2026 |
 | [**Readability.js**](https://github.com/mozilla/readability) | Mozilla's article extractor, the engine behind Firefox Reader View. | JavaScript | Apache-2.0 | ⭐ 11.6k | 🟢 Jul 2026 |
+| [**Defuddle**](https://github.com/kepano/defuddle) | Strips sidebars, headers, footers and comments from a page and returns the main content as clean HTML or Markdown. Runs in the browser, in Node.js or as a CLI. | TypeScript | MIT | ![stars](https://img.shields.io/github/stars/kepano/defuddle?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/kepano/defuddle?style=flat-square&label=) |
 
 ### Parsing & cleaning
 
