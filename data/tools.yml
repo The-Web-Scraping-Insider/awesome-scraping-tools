@@ -51,6 +51,7 @@ sections:
 
 tools:
   - {name: Scrapfly Anti-bot Detector, category: Anti-bot recon, repo: scrapfly/Antibot-Detector, lang: JavaScript, license: NPOSL-3.0, status: listed, desc: "Chrome extension that flags which anti-bot vendor (Cloudflare, Akamai, DataDome, AWS WAF), CAPTCHA and fingerprinting tricks a page uses. First thing to run on a new target."}
+  - {name: wafw00f, category: Anti-bot recon, repo: EnableSecurity/wafw00f, lang: Python, license: BSD-3-Clause, status: listed, desc: "CLI that identifies the web application firewall in front of a site, such as Cloudflare, Imperva or PerimeterX. It can send attack-like requests when a normal one is inconclusive, so get permission before using it on a site you do not own."}
   - {name: webanalyze, category: Tech detection, repo: rverton/webanalyze, lang: Go, license: MIT, status: listed, desc: "Go port of Wappalyzer. CLI that detects a site's tech stack (CMS, frameworks, CDNs) in bulk."}
   - {name: wappalyzergo, category: Tech detection, repo: projectdiscovery/wappalyzergo, lang: Go, license: MIT, status: listed, desc: "Wappalyzer-style tech fingerprinting as a Go library, easy to embed in pipelines."}
 
@@ -69,6 +70,8 @@ tools:
   - {name: rnet, category: TLS / HTTP impersonation, repo: 0x676e67/rnet, lang: Rust/Python, license: check, status: listed, desc: "Python bindings for a fast Rust HTTP client with browser impersonation."}
   - {name: impit, category: TLS / HTTP impersonation, repo: apify/impit, lang: Rust/Node/Python, license: Apache-2.0, status: listed, desc: "Rust HTTP client from Apify with patched rustls that matches Chrome and Firefox TLS and HTTP/2/3 fingerprints. Ships Node and Python bindings, so you get impersonation without curl."}
   - {name: httpcloak, category: TLS / HTTP impersonation, repo: sardanioss/httpcloak, lang: Go, license: MIT, status: listed, desc: "Go HTTP client that copies Chrome, Firefox and Safari TLS (JA3/JA4), HTTP/2 settings and header order, with HTTP/3, sessions and proxy support. A newer alternative to tls-client."}
+  - {name: primp, category: TLS / HTTP impersonation, repo: deedy5/primp, lang: Rust/Python, license: MIT, status: listed, desc: "Python HTTP client built in Rust that copies the TLS and HTTP/2 fingerprints of Chrome, Safari, Edge, Firefox or Opera. Pick a browser and OS profile, or a random one."}
+  - {name: wreq-js, category: TLS / HTTP impersonation, repo: sqdshguy/wreq-js, lang: TypeScript/Rust, license: MIT, status: listed, desc: "Node.js HTTP client with Chrome and Firefox TLS and HTTP/2 fingerprints, cookie sessions, proxies and WebSockets. Lets JavaScript scrapers match a browser handshake without launching one."}
   - {name: hrequests, category: TLS / HTTP impersonation, repo: daijro/hrequests, lang: Python, license: check, status: review, desc: "requests replacement with TLS impersonation and a headless-browser fallback."}
   - {name: fingerprint-suite, category: Headers & fingerprints, repo: apify/fingerprint-suite, lang: TypeScript, license: Apache-2.0, status: listed, desc: "Apify's header-generator, fingerprint-generator and fingerprint-injector, modelled on real traffic."}
   - {name: BrowserForge, category: Headers & fingerprints, repo: daijro/browserforge, lang: Python, license: Apache-2.0, status: listed, desc: "Python reimplementation of fingerprint-suite. Realistic headers and fingerprints in about 0.1 ms."}
@@ -109,6 +112,7 @@ tools:
   - {name: synchrony, category: JS deobfuscation, repo: relative/synchrony, lang: TypeScript, license: check, status: listed, desc: "Cleaner and deobfuscator for javascript-obfuscator output."}
   - {name: javascript-deobfuscator, category: JS deobfuscation, repo: ben-sb/javascript-deobfuscator, lang: TypeScript, license: check, status: listed, desc: "General-purpose deobfuscator behind deobfuscate.io."}
   - {name: REstringer, category: JS deobfuscation, repo: HumanSecurity/restringer, lang: JavaScript, license: MIT, status: listed, desc: "Detects the obfuscation type and applies 40+ safe and sandboxed passes to recover strings and simplify control flow. Useful on anti-bot scripts that webcrack does not fully unpack."}
+  - {name: wakaru, category: JS deobfuscation, repo: pionxzh/wakaru, lang: Rust, license: Apache-2.0, status: listed, desc: "Splits webpack, esbuild, Browserify and Metro bundles into modules and rewrites minified or transpiled code as modern JavaScript. Helps when tracing how a site builds its API requests."}
   - {name: de4js, category: JS deobfuscation, repo: lelinhtinh/de4js, lang: JavaScript, license: MIT, status: review, desc: "Web-based deobfuscator and unpacker (packer, JSFuck, obfuscator.io)."}
   - {name: jd, category: JS deobfuscation, repo: ejfkdev/jd, lang: Go, license: check, status: review, desc: "Go port of webcrack and synchrony as one binary."}
 
@@ -118,6 +122,7 @@ tools:
   - {name: html-to-markdown (Go), category: HTML to Markdown, repo: JohannesKaufmann/html-to-markdown, lang: Go, license: MIT, status: listed, desc: "Go library and CLI that converts HTML, or whole pages, to clean Markdown with plugin rules. Handy for Go scrapers feeding pages to LLMs."}
   - {name: Trafilatura, category: HTML to Markdown, repo: adbar/trafilatura, lang: Python, license: Apache-2.0, status: listed, desc: "Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML."}
   - {name: Readability.js, category: HTML to Markdown, repo: mozilla/readability, lang: JavaScript, license: Apache-2.0, status: listed, desc: "Mozilla's article extractor, the engine behind Firefox Reader View."}
+  - {name: Defuddle, category: HTML to Markdown, repo: kepano/defuddle, lang: TypeScript, license: MIT, status: listed, desc: "Strips sidebars, headers, footers and comments from a page and returns the main content as clean HTML or Markdown. Runs in the browser, in Node.js or as a CLI."}
   - {name: markdowner, category: HTML to Markdown, repo: dhravya/markdowner, lang: TypeScript, license: check, status: review, desc: "Service that turns any site into LLM-ready Markdown."}
   - {name: extruct, category: Parsing & cleaning, repo: scrapinghub/extruct, lang: Python, license: BSD-3, status: listed, desc: "Pulls JSON-LD, microdata, OpenGraph and RDFa out of HTML. Often the easiest data on the page."}
   - {name: price-parser, category: Parsing & cleaning, repo: scrapinghub/price-parser, lang: Python, license: BSD-3, status: listed, desc: "Extracts amount and currency from messy price strings."}
