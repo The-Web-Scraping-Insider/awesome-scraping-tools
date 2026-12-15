@@ -7,7 +7,7 @@ Recon, stealth, unblocking, API discovery, deobfuscation, cleaning and monitorin
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Tools](https://img.shields.io/badge/tools-54-blue.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-59-blue.svg)](#contents)
 [![Newsletter](https://img.shields.io/badge/newsletter-Web%20Scraping%20Insider-orange.svg)](https://thewebscrapinginsider.beehiiv.com)
 
 </div>
@@ -68,6 +68,7 @@ Fingerprint and bot-detection test pages. Point your scraper at these and see wh
 |---|---|---|---|---:|---|
 | [**CreepJS**](https://github.com/abrahamjuliot/creepjs) | Exposes leaks and lies in spoofed browser fingerprints. The standard benchmark for stealth setups (only the GitHub Pages deploy is official). | JavaScript | MIT | ⭐ 2.6k | 🟢 Jun 2026 |
 | [**rebrowser-bot-detector**](https://github.com/rebrowser/rebrowser-bot-detector) | Modern tests for Puppeteer/Playwright automation leaks (Runtime.enable, CDP, sourceURL). | JavaScript | ? | ⭐ 170 | 🟢 Oct 2026 |
+| [**fingerproxy**](https://github.com/wi1dcard/fingerproxy) | Self-hosted HTTPS reverse proxy that computes JA3, JA4 and Akamai HTTP/2 fingerprints for each request and passes them to a backend as headers. Put it in front of a test endpoint to see exactly what your client sends. | Go | Apache-2.0 | ![stars](https://img.shields.io/github/stars/wi1dcard/fingerproxy?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/wi1dcard/fingerproxy?style=flat-square&label=) |
 | [**Brotector**](https://github.com/kaliiiiiiiiii/brotector) | Aggressive webdriver/CDP detector. A good stress test for stealth browsers. | JavaScript | MIT | ⭐ 283 | 🗄️ Archived |
 | [**BotD**](https://github.com/fingerprintjs/botd) | FingerprintJS's open-source client-side bot detection. Run your scraper against it to see what gets flagged. | TypeScript | MIT | ⭐ 1.5k | 🟢 Nov 2026 |
 | [**FPScanner**](https://github.com/antoinevastel/fpscanner) | Self-hosted fingerprinting and bot detection library by Antoine Vastel. | JavaScript | MIT | ⭐ 807 | 🟢 Aug 2026 |
@@ -137,6 +138,7 @@ Intercept traffic, then turn it into something you can call directly. Usually fa
 | [**HTTP Toolkit**](https://github.com/httptoolkit/httptoolkit) | GUI HTTPS debugger with one-click interception for browsers, Docker and Android. | TypeScript | AGPL-3.0 | ⭐ 3.7k | 🟡 Feb 2026 |
 | [**mitmproxy2swagger**](https://github.com/alufers/mitmproxy2swagger) | Turns mitmproxy captures or HAR files into an OpenAPI spec of a site's hidden API. | Python | MIT | ⭐ 9.8k | 🟢 Jun 2026 |
 | [**Reverse API Engineer**](https://github.com/kalil0321/reverse-api-engineer) | Records browser traffic (manually or via an AI coding agent) and generates a typed client for the endpoints a site actually calls. Python, TypeScript, Go and other output languages. | Python | MIT | ⭐ 5.6k | 🟢 Dec 2026 |
+| [**Vespasian**](https://github.com/praetorian-inc/vespasian) | Crawls a site in a headless browser, or imports HAR, Burp or mitmproxy captures, and generates OpenAPI, GraphQL SDL or WSDL specs for the endpoints it saw. A quick map of a site's hidden API. | Go | Apache-2.0 | ![stars](https://img.shields.io/github/stars/praetorian-inc/vespasian?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/praetorian-inc/vespasian?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -150,6 +152,7 @@ Deobfuscate and unpack the scripts that generate tokens and sensor data.
 | [**synchrony**](https://github.com/relative/synchrony) | Cleaner and deobfuscator for javascript-obfuscator output. | TypeScript | GPL-3.0 | ⭐ 1.3k | 🟢 Jul 2026 |
 | [**javascript-deobfuscator**](https://github.com/ben-sb/javascript-deobfuscator) | General-purpose deobfuscator behind deobfuscate.io. | TypeScript | Apache-2.0 | ⭐ 1.2k | 🟡 Jul 2025 |
 | [**REstringer**](https://github.com/HumanSecurity/restringer) | Detects the obfuscation type and applies 40+ safe and sandboxed passes to recover strings and simplify control flow. Useful on anti-bot scripts that webcrack does not fully unpack. | JavaScript | MIT | ⭐ 626 | 🟡 Dec 2025 |
+| [**humanify**](https://github.com/jehna/humanify) | Uses an LLM (OpenAI, Anthropic, Gemini or a local Ollama model) to suggest readable names for minified variables and functions, then renames them at the AST level so the code still runs the same. Run it after webcrack to make anti-bot scripts easier to read. | Rust | MIT | ![stars](https://img.shields.io/github/stars/jehna/humanify?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/jehna/humanify?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -177,6 +180,8 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 | [**dateparser**](https://github.com/scrapinghub/dateparser) | Parses human dates in 200+ languages ("2 days ago", "le 3 mars"). | Python | BSD-3 | ⭐ 2.9k | 🟢 Dec 2026 |
 | [**chompjs**](https://github.com/Nykakin/chompjs) | Parses JavaScript objects inside <script> tags into Python dicts. | Python | MIT | ⭐ 222 | 🟢 Oct 2026 |
 | [**html-text**](https://github.com/zytedata/html-text) | Clean, whitespace-aware text extraction from HTML. | Python | MIT | ⭐ 20 | 🟢 Dec 2026 |
+| [**Lightfeed Extractor**](https://github.com/lightfeed/extractor) | TypeScript library that converts HTML to cleaned Markdown and extracts fields into a Zod schema with any LangChain chat model. Useful when writing selectors for every layout is not worth it. | TypeScript | Apache-2.0 | ![stars](https://img.shields.io/github/stars/lightfeed/extractor?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/lightfeed/extractor?style=flat-square&label=) |
+| [**LLM Scraper**](https://github.com/mishushakov/llm-scraper) | Takes a Playwright page and returns typed data that matches a Zod or JSON schema, using an LLM on its HTML, Markdown, text or a screenshot. It can also generate reusable extraction code, so you do not pay for an LLM call on every page. | TypeScript | MIT | ![stars](https://img.shields.io/github/stars/mishushakov/llm-scraper?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/mishushakov/llm-scraper?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
