@@ -7,7 +7,7 @@ Recon, stealth, unblocking, API discovery, deobfuscation, cleaning and monitorin
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Tools](https://img.shields.io/badge/tools-54-blue.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-59-blue.svg)](#contents)
 [![Newsletter](https://img.shields.io/badge/newsletter-Web%20Scraping%20Insider-orange.svg)](https://thewebscrapinginsider.beehiiv.com)
 
 </div>
@@ -124,6 +124,8 @@ Check, rotate and run your own proxy layer.
 | [**proxy-scraper-checker**](https://github.com/monosans/proxy-scraper-checker) | Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained. | Rust | MIT | ⭐ 1.4k | 🟢 Dec 2026 |
 | [**Rota**](https://github.com/alpkeskin/rota) | Self-hosted rotating proxy server with health checks, rotation strategies and a web dashboard. Point your scraper at one endpoint and let it manage the pool. | Go | Apache-2.0 | ⭐ 789 | 🟢 Dec 2026 |
 | [**proxy.py**](https://github.com/abhinavsingh/proxy.py) | Lightweight, pluggable proxy server. Handy for custom rotation or header logic. | Python | BSD-3 | ⭐ 3.6k | 🔴 Mar 2025 |
+| [**proxybroker2**](https://github.com/bluet/proxybroker2) | Maintained fork of ProxyBroker that finds public proxies, checks them for anonymity and protocol support, and serves them as a local auto-rotating proxy. Replaces the stale original. | Python | Apache-2.0 | ![stars](https://img.shields.io/github/stars/bluet/proxybroker2?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/bluet/proxybroker2?style=flat-square&label=) |
+| [**swiftshadow**](https://github.com/sachin-sankar/swiftshadow) | Small Python library that fetches free proxies from several providers, validates and caches them, and rotates them for you. Filter by country and protocol. | Python | ? | ![stars](https://img.shields.io/github/stars/sachin-sankar/swiftshadow?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/sachin-sankar/swiftshadow?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
@@ -167,6 +169,8 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 | [**html-to-markdown (Go)**](https://github.com/JohannesKaufmann/html-to-markdown) | Go library and CLI that converts HTML, or whole pages, to clean Markdown with plugin rules. Handy for Go scrapers feeding pages to LLMs. | Go | MIT | ⭐ 3.9k | 🟢 Dec 2026 |
 | [**Trafilatura**](https://github.com/adbar/trafilatura) | Extracts main text, metadata and comments; outputs text, Markdown, JSON or XML. | Python | Apache-2.0 | ⭐ 7.4k | 🟢 Dec 2026 |
 | [**Readability.js**](https://github.com/mozilla/readability) | Mozilla's article extractor, the engine behind Firefox Reader View. | JavaScript | Apache-2.0 | ⭐ 11.6k | 🟢 Jul 2026 |
+| [**Defuddle**](https://github.com/kepano/defuddle) | Strips sidebars, headers, footers and comments to keep a page's main content, then returns clean HTML or Markdown with metadata. Works as a Readability replacement in Node or the browser. | TypeScript | MIT | ![stars](https://img.shields.io/github/stars/kepano/defuddle?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/kepano/defuddle?style=flat-square&label=) |
+| [**agent-fetch**](https://github.com/teng-lin/agent-fetch) | Local fetcher that requests pages with browser TLS fingerprints (via httpcloak), runs several extractors (Readability, JSON-LD, Next.js data, WordPress API) and keeps the most complete result as Markdown, text or JSON. | TypeScript | MIT | ![stars](https://img.shields.io/github/stars/teng-lin/agent-fetch?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/teng-lin/agent-fetch?style=flat-square&label=) |
 
 ### Parsing & cleaning
 
@@ -177,6 +181,7 @@ Turn HTML into clean text, Markdown for LLMs, or structured fields.
 | [**dateparser**](https://github.com/scrapinghub/dateparser) | Parses human dates in 200+ languages ("2 days ago", "le 3 mars"). | Python | BSD-3 | ⭐ 2.9k | 🟢 Dec 2026 |
 | [**chompjs**](https://github.com/Nykakin/chompjs) | Parses JavaScript objects inside <script> tags into Python dicts. | Python | MIT | ⭐ 223 | 🟢 Oct 2026 |
 | [**html-text**](https://github.com/zytedata/html-text) | Clean, whitespace-aware text extraction from HTML. | Python | MIT | ⭐ 20 | 🟢 Dec 2026 |
+| [**Lightfeed Extractor**](https://github.com/lightfeed/extractor) | Turns HTML into Markdown, asks an LLM to fill a Zod schema, then validates and repairs the output so partial results survive. Works with OpenAI, Gemini or a local Ollama model. | TypeScript | Apache-2.0 | ![stars](https://img.shields.io/github/stars/lightfeed/extractor?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/lightfeed/extractor?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
