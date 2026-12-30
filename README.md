@@ -7,7 +7,7 @@ Recon, stealth, unblocking, API discovery, deobfuscation, cleaning and monitorin
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Tools](https://img.shields.io/badge/tools-54-blue.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-55-blue.svg)](#contents)
 [![Newsletter](https://img.shields.io/badge/newsletter-Web%20Scraping%20Insider-orange.svg)](https://thewebscrapinginsider.beehiiv.com)
 
 </div>
@@ -91,6 +91,7 @@ Match a real browser's TLS handshake, HTTP/2 settings and headers without runnin
 | [**rnet**](https://github.com/0x676e67/rnet) | Python bindings for a fast Rust HTTP client with browser impersonation. | Rust/Python | Apache-2.0 | ⭐ 1.6k | 🟢 Dec 2026 |
 | [**impit**](https://github.com/apify/impit) | Rust HTTP client from Apify with patched rustls that matches Chrome and Firefox TLS and HTTP/2/3 fingerprints. Ships Node and Python bindings, so you get impersonation without curl. | Rust/Node/Python | Apache-2.0 | ⭐ 688 | 🟢 Dec 2026 |
 | [**httpcloak**](https://github.com/sardanioss/httpcloak) | Go HTTP client that copies Chrome, Firefox and Safari TLS (JA3/JA4), HTTP/2 settings and header order, with HTTP/3, sessions and proxy support. A newer alternative to tls-client. | Go | MIT | ⭐ 1.4k | 🟢 Nov 2026 |
+| [**mimicry**](https://github.com/roachadam/mimicry) | Go HTTP client with Python and Node SDKs that reproduces Chrome, Firefox and Safari TLS, HTTP/2, HTTP/3 and header order, checked against captures from the real browsers. | Go/Python/Node | MIT | ![stars](https://img.shields.io/github/stars/roachadam/mimicry?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/roachadam/mimicry?style=flat-square&label=) |
 
 ### Headers & fingerprints
 
