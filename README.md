@@ -7,7 +7,7 @@ Recon, stealth, unblocking, API discovery, deobfuscation, cleaning and monitorin
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Tools](https://img.shields.io/badge/tools-54-blue.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-55-blue.svg)](#contents)
 [![Newsletter](https://img.shields.io/badge/newsletter-Web%20Scraping%20Insider-orange.svg)](https://thewebscrapinginsider.beehiiv.com)
 
 </div>
@@ -124,6 +124,7 @@ Check, rotate and run your own proxy layer.
 | [**proxy-scraper-checker**](https://github.com/monosans/proxy-scraper-checker) | Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained. | Rust | MIT | ⭐ 1.4k | 🟢 Dec 2026 |
 | [**Rota**](https://github.com/alpkeskin/rota) | Self-hosted rotating proxy server with health checks, rotation strategies and a web dashboard. Point your scraper at one endpoint and let it manage the pool. | Go | Apache-2.0 | ⭐ 789 | 🟢 Dec 2026 |
 | [**proxy.py**](https://github.com/abhinavsingh/proxy.py) | Lightweight, pluggable proxy server. Handy for custom rotation or header logic. | Python | BSD-3 | ⭐ 3.6k | 🔴 Mar 2025 |
+| [**Proxy Workbench**](https://github.com/DavidVoitenko/proxy-workbench) | Finds free public proxies, checks them and puts the working ones behind one local address that rotates them. Also has a free VPN. | Python | AGPL-3.0 | ![stars](https://img.shields.io/github/stars/DavidVoitenko/proxy-workbench?style=flat-square&label=%E2%98%85&color=555) | ![last commit](https://img.shields.io/github/last-commit/DavidVoitenko/proxy-workbench?style=flat-square&label=) |
 
 <div align="right"><a href="#contents">↑ back to top</a></div>
 
