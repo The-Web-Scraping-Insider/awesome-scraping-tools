@@ -95,6 +95,7 @@ tools:
   - {name: proxy-scraper-checker, category: Proxy tools, repo: monosans/proxy-scraper-checker, lang: Rust, license: MIT, status: listed, desc: "Scrapes and checks public HTTP, SOCKS4 and SOCKS5 proxies. Actively maintained."}
   - {name: Rota, category: Proxy tools, repo: alpkeskin/rota, lang: Go, license: Apache-2.0, status: listed, desc: "Self-hosted rotating proxy server with health checks, rotation strategies and a web dashboard. Point your scraper at one endpoint and let it manage the pool."}
   - {name: proxy.py, category: Proxy tools, repo: abhinavsingh/proxy.py, lang: Python, license: BSD-3, status: listed, desc: "Lightweight, pluggable proxy server. Handy for custom rotation or header logic."}
+  - {name: Proxy Workbench, category: Proxy tools, repo: DavidVoitenko/proxy-workbench, lang: Python, license: AGPL-3.0, status: listed, desc: "Finds free public proxies, checks them and puts the working ones behind one local address that rotates them. Also has a free VPN."}
   - {name: ProxyBroker, category: Proxy tools, repo: constverum/ProxyBroker, lang: Python, license: Apache-2.0, status: review, desc: "Finds, checks and serves public proxies. Stale; a proxybroker2 fork exists."}
 
   - {name: mitmproxy, category: API discovery & interception, repo: mitmproxy/mitmproxy, lang: Python, license: MIT, status: listed, desc: "Intercepting HTTPS proxy with Python scripting. The go-to for finding mobile and hidden APIs."}
